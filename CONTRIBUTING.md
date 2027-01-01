@@ -26,7 +26,7 @@ Small and new projects are welcome. You can submit your own app.
      "slug": "maccy",
      "name": "Maccy",
      "description": "Search your clipboard history with a keystroke, in a lightweight app that stays out of the way.",
-     "category": "launch",
+     "category": "clipboard",
      "repo": "p0deje/Maccy",
      "website": "https://maccy.app",
      "license": "MIT",
@@ -41,7 +41,7 @@ Small and new projects are welcome. You can submit your own app.
    }
    ```
 
-   - `category` is an `id` from `data/categories.json`.
+   - `category` is an `id` from `data/categories.json`. If nothing fits, suggest a new category in the pull request.
    - `slug` matches the app's page on [macnative.io](https://macnative.io/open-source), which the **Details** link uses. If the app isn't there yet, [submit it](https://macnative.io/submit) too, or say so in the pull request and we'll sort it out.
    - Use `null` for `website`, `minMacOS` or `homebrew` if they don't apply.
    - Leave `stars` at `0` and `latestRelease` as `null`. They fill in automatically.

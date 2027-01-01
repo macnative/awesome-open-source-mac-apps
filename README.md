@@ -15,20 +15,16 @@ A curated list of **75 open source Mac apps** you can install today, from menu b
 
 ## Contents
 
-| Category | Apps | Start with |
-| :-- | :-: | :-- |
-| 🚀 [Launchers & Clipboard](#launchers--clipboard) | 4 | Maccy, Tinycast, Vicinae |
-| 🧭 [Menu Bar, Notch & Dock](#menu-bar-notch--dock) | 8 | Thaw, Docky, MacTools |
-| 🖥️ [Windows, Display & Input](#windows-display--input) | 5 | MonitorControl, Remote Buddy, KeyFlag |
-| 🗂️ [Files, Disk & System](#files-disk--system) | 9 | Purge, CaskHub, AirSync |
-| 📅 [Productivity & Reading](#productivity--reading) | 6 | NetNewsWire, Itsycal, Clocker |
-| 📝 [Notes & Markdown](#notes--markdown) | 3 | Tolaria, MarkEdit, Markdown Preview |
-| 🎬 [Photo, Video & Design](#photo-video--design) | 10 | IINA, Cap, Palmier Pro |
-| 🎧 [Audio & Music](#audio--music) | 9 | FineTune, Lyrimuse, MacAmp |
-| 🛠️ [Developer Tools](#developer-tools) | 10 | Zed, Ghostty, CodeEdit |
-| ✨ [AI & Automation](#ai--automation) | 6 | Osaurus, Apfel, Television |
-| 🤖 [Coding Agent Companions](#coding-agent-companions) | 5 | Perch, Lunavect, Notchme |
-| 🔎 [Source-Available Apps](#source-available-apps) | 4 | Clearly, Contained, Devot |
+| | Categories |
+| :-- | :-- |
+| **Everyday Tools** | 🚀 [Launchers](#launchers) <sub>2</sub><br>📋 [Clipboard Managers](#clipboard-managers) <sub>2</sub><br>📅 [Calendars, Time Zones & Reminders](#calendars-time-zones--reminders) <sub>3</sub><br>📝 [Markdown Editors & Notes](#markdown-editors--notes) <sub>3</sub><br>📚 [RSS Readers & Ebook Libraries](#rss-readers--ebook-libraries) <sub>2</sub> |
+| **Desktop & Input** | 🧭 [Menu Bar Apps](#menu-bar-apps) <sub>3</sub><br>💻 [Notch Apps](#notch-apps) <sub>2</sub><br>🎨 [Dock, Wallpaper & Customization](#dock-wallpaper--customization) <sub>4</sub><br>🖥️ [Window Management & Displays](#window-management--displays) <sub>2</sub><br>⌨️ [Keyboard & Input Tools](#keyboard--input-tools) <sub>3</sub> |
+| **Files & System** | 🗂️ [File Managers](#file-managers) <sub>3</sub><br>📦 [File Sharing, Conversion & Encryption](#file-sharing-conversion--encryption) <sub>4</sub><br>🧹 [Disk Cleaners](#disk-cleaners) <sub>2</sub><br>🔍 [App Installers & Inspectors](#app-installers--inspectors) <sub>2</sub> |
+| **Photo & Video** | 📸 [Screenshots & Screen Recording](#screenshots--screen-recording) <sub>4</sub><br>🎬 [Video Players & Editors](#video-players--editors) <sub>3</sub><br>🖌️ [Design & Image Editing](#design--image-editing) <sub>3</sub> |
+| **Audio** | 🎚️ [Volume & Sound Control](#volume--sound-control) <sub>3</sub><br>🎵 [Music Players & Lyrics](#music-players--lyrics) <sub>4</sub><br>🎙️ [Dictation & Teleprompters](#dictation--teleprompters) <sub>2</sub> |
+| **Development** | 👩‍💻 [Code Editors & Terminals](#code-editors--terminals) <sub>3</sub><br>🔀 [Git & GitHub Tools](#git--github-tools) <sub>2</sub><br>🛠️ [Database, Port & Device Tools](#database-port--device-tools) <sub>3</sub> |
+| **AI** | ✨ [Local AI & Multi-Agent Apps](#local-ai--multi-agent-apps) <sub>3</sub><br>🔌 [AI Agent Tools](#ai-agent-tools) <sub>3</sub><br>🤖 [Coding Agent Monitors & Terminals](#coding-agent-monitors--terminals) <sub>5</sub> |
+| **Other** | 🔎 [Source-Available Apps](#source-available-apps) <sub>4</sub> |
 
 More: [Free alternatives](#free-alternatives-to-paid-mac-apps) · [Most starred](#most-starred) · [FAQ](#faq) · [Contributing](#contributing)
 
@@ -77,86 +73,43 @@ The ten open source Mac apps on this list with the most GitHub stars.
 | 9 | **[Palmier Pro](https://github.com/palmier-io/palmier-pro)** | Edit video on a timeline that Claude, Codex or Cursor can work on with you. | ⭐&nbsp;15k |
 | 10 | **[Thaw](https://github.com/thaw-app/Thaw)** | Hide, arrange and search menu bar items, with a floating bar for the ones you tuck away. | ⭐&nbsp;13k |
 
-## Launchers & Clipboard
+## Launchers
 
-Open anything from the keyboard and get back what you copied.
+Open apps, run commands and find things from the keyboard.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/tinycast.svg" width="44" height="44" alt="Tinycast icon"> | **[Tinycast](https://github.com/abue-ammar/tinycast)**<br>Launch apps, search clipboard history, calculate, expand snippets and tile windows from one small launcher.<br><sub>SwiftUI · macOS 26+ · AGPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://tinycast.dev) · [Download](https://github.com/abue-ammar/tinycast/releases) · [Details](https://macnative.io/apps/tinycast)</sub><br>`brew install --cask tinycast` | ⭐&nbsp;11k |
+| <img src="assets/icons/vicinae.png" width="44" height="44" alt="Vicinae icon"> | **[Vicinae](https://github.com/vicinaehq/vicinae)**<br>Launch apps, search clipboard history and run Raycast extensions from a command palette written in C++.<br><sub>Qt · macOS 14.4+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://vicinae.com) · [Download](https://github.com/vicinaehq/vicinae/releases) · [Details](https://macnative.io/apps/vicinae)</sub><br>`brew install --cask vicinae` | ⭐&nbsp;11k |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Clipboard Managers
+
+Get back anything you copied.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
 | <img src="assets/icons/maccy.png" width="44" height="44" alt="Maccy icon"> | **[Maccy](https://github.com/p0deje/Maccy)**<br>Search your clipboard history with a keystroke, in a lightweight app that stays out of the way.<br><sub>SwiftUI · macOS 14+ · MIT · Released Oct 2026</sub><br><sub>[Website](https://maccy.app) · [Download](https://github.com/p0deje/Maccy/releases) · [Details](https://macnative.io/apps/maccy)</sub><br>`brew install --cask maccy` | ⭐&nbsp;23k |
-| <img src="assets/icons/tinycast.svg" width="44" height="44" alt="Tinycast icon"> | **[Tinycast](https://github.com/abue-ammar/tinycast)**<br>Launch apps, search clipboard history, calculate, expand snippets and tile windows from one small launcher.<br><sub>SwiftUI · macOS 26+ · AGPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://tinycast.dev) · [Download](https://github.com/abue-ammar/tinycast/releases) · [Details](https://macnative.io/apps/tinycast)</sub><br>`brew install --cask tinycast` | ⭐&nbsp;11k |
-| <img src="assets/icons/vicinae.png" width="44" height="44" alt="Vicinae icon"> | **[Vicinae](https://github.com/vicinaehq/vicinae)**<br>Launch apps, search clipboard history and run Raycast extensions from a command palette written in C++.<br><sub>Qt · macOS 14.4+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://vicinae.com) · [Download](https://github.com/vicinaehq/vicinae/releases) · [Details](https://macnative.io/apps/vicinae)</sub><br>`brew install --cask vicinae` | ⭐&nbsp;11k |
 | <img src="assets/icons/whisk.png" width="44" height="44" alt="Whisk icon"> | **[Whisk](https://github.com/nathan-poncet/whisk)**<br>Browse a visual clipboard history with pins, search operators, a paste stack and rich previews.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://nathan-poncet.github.io/whisk/) · [Download](https://github.com/nathan-poncet/whisk/releases) · [Details](https://macnative.io/apps/whisk)</sub> | ⭐&nbsp;39 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Menu Bar, Notch & Dock
+## Calendars, Time Zones & Reminders
 
-Tidy the menu bar, put the notch to work, or rethink the Dock.
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
-| :-: | :-- | --: |
-| <img src="assets/icons/thaw.png" width="44" height="44" alt="Thaw icon"> | **[Thaw](https://github.com/thaw-app/Thaw)**<br>Hide, arrange and search menu bar items, with a floating bar for the ones you tuck away.<br><sub>SwiftUI · macOS 26+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/thaw-app/Thaw/releases) · [Details](https://macnative.io/apps/thaw)</sub><br>`brew install --cask thaw` | ⭐&nbsp;13k |
-| <img src="assets/icons/docky.png" width="44" height="44" alt="Docky icon"> | **[Docky](https://github.com/josejuanqm/docky)**<br>Replace the Dock with one you can lay out yourself, with live window previews, widgets and a Launchpad.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Oct 2026</sub><br><sub>[Website](https://getdocky.com) · [Download](https://github.com/josejuanqm/docky/releases) · [Details](https://macnative.io/apps/docky)</sub> | ⭐&nbsp;1.5k |
-| <img src="assets/icons/mactools.png" width="44" height="44" alt="MacTools icon"> | **[MacTools](https://github.com/mactools-app/MacTools)**<br>Get a collection of small menu bar tools behind one searchable command palette.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://mactools.ggbond.app) · [Download](https://github.com/mactools-app/MacTools/releases) · [Details](https://macnative.io/apps/mactools)</sub><br>`brew install --cask mactools` | ⭐&nbsp;1.5k |
-| <img src="assets/icons/batteryboi.png" width="44" height="44" alt="BatteryBoi icon"> | **[BatteryBoi](https://github.com/thebarbican19/BatteryBoi)**<br>See battery time left in hours and minutes, plus the charge of your Bluetooth accessories.<br><sub>SwiftUI · macOS 11+ · GPL-3.0 · Released Sep 2023</sub><br><sub>[Download](https://github.com/thebarbican19/BatteryBoi/releases) · [Details](https://macnative.io/apps/batteryboi)</sub> | ⭐&nbsp;871 |
-| <img src="assets/icons/ledge-2.png" width="44" height="44" alt="Ledge icon"> | **[Ledge](https://github.com/egemertbalcik/Ledge)**<br>Turn the notch into a panel for music, a focus timer, your next meeting, weather and notes.<br><sub>SwiftUI · macOS 15+ · GPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://ledgeapp.dev) · [Download](https://github.com/egemertbalcik/Ledge/releases) · [Details](https://macnative.io/apps/ledge-2)</sub> | ⭐&nbsp;31 |
-| <img src="assets/icons/cybokron-dock-groups.png" width="44" height="44" alt="Cybokron Dock Groups icon"> | **[Cybokron Dock Groups](https://github.com/ercanatay/cybokron-dock-groups)**<br>Group apps and websites, then open, hide or quit each group from its own Dock icon.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://cybokron.com/dock-groups/) · [Download](https://github.com/ercanatay/cybokron-dock-groups/releases) · [Details](https://macnative.io/apps/cybokron-dock-groups)</sub> | ⭐&nbsp;16 |
-| <img src="assets/icons/visor.png" width="44" height="44" alt="Visor icon"> | **[Visor](https://github.com/apurvamukherjee/visor)**<br>Use the notch for music, lyrics, calendar, tasks and a file shelf.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://apurvamukherjee.github.io/visor/) · [Download](https://github.com/apurvamukherjee/visor/releases) · [Details](https://macnative.io/apps/visor)</sub> | ⭐&nbsp;6 |
-| <img src="assets/icons/charge-wave.png" width="44" height="44" alt="Charge Wave icon"> | **[Charge Wave](https://github.com/daniel-trackpad-apps/charge-wave)**<br>Play a water or physics animation beside the port when you plug in MagSafe.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://daniel-trackpad-apps.github.io/charge-wave/) · [Download](https://github.com/daniel-trackpad-apps/charge-wave/releases) · [Details](https://macnative.io/apps/charge-wave)</sub> | ⭐&nbsp;2 |
-
-<div align="right"><a href="#contents">↑ Back to contents</a></div>
-
-## Windows, Display & Input
-
-Control windows, external monitors, keyboards and trackpads.
+See what's next and plan across time zones.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
-| <img src="assets/icons/monitorcontrol.png" width="44" height="44" alt="MonitorControl icon"> | **[MonitorControl](https://github.com/MonitorControl/MonitorControl)**<br>Control the brightness and volume of external monitors with your keyboard or menu bar.<br><sub>SwiftUI · macOS 10.14+ · MIT · Released Sep 2026</sub><br><sub>[Website](https://monitorcontrol.app) · [Download](https://github.com/MonitorControl/MonitorControl/releases) · [Details](https://macnative.io/apps/monitorcontrol)</sub><br>`brew install --cask monitorcontrol` | ⭐&nbsp;35k |
-| <img src="assets/icons/remote-buddy.png" width="44" height="44" alt="Remote Buddy icon"> | **[Remote Buddy](https://github.com/zfdang/remote-buddy)**<br>Turn a Bluetooth remote into a voice input button and per-app shortcut controller.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://remote.zfdang.com/index.en.html) · [Download](https://github.com/zfdang/remote-buddy/releases) · [Details](https://macnative.io/apps/remote-buddy)</sub> | ⭐&nbsp;496 |
-| <img src="assets/icons/keyflag.png" width="44" height="44" alt="KeyFlag icon"> | **[KeyFlag](https://github.com/kurtcz/KeyFlag)**<br>See your current keyboard layout as a flag in the menu bar and by the cursor, remembered for each app.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/kurtcz/KeyFlag/releases) · [Details](https://macnative.io/apps/keyflag)</sub> | ⭐&nbsp;5 |
-| <img src="assets/icons/gesture-window.png" width="44" height="44" alt="Gesture Window icon"> | **[Gesture Window](https://github.com/laszlo-farkas/gesture-window)**<br>Snap, maximize or minimize windows with trackpad gestures you choose.<br><sub>Swift · BSD-3-Clause · Released Dec 2026</sub><br><sub>[Website](https://laszlo-farkas.com/apps/gesture-window/) · [Download](https://github.com/laszlo-farkas/gesture-window/releases) · [Details](https://macnative.io/apps/gesture-window)</sub> | ⭐&nbsp;4 |
-| <img src="assets/icons/ezswitch.png" width="44" height="44" alt="EzSwitch icon"> | **[EzSwitch](https://github.com/alexrel/EzSwitch)**<br>Switch keyboard layouts with a tap, and fix text typed in the wrong layout with a double Shift.<br><sub>Swift · MIT · Released Nov 2026</sub><br><sub>[Website](https://alexrel.com/ezswitch) · [Download](https://github.com/alexrel/EzSwitch/releases) · [Details](https://macnative.io/apps/ezswitch)</sub> | ⭐&nbsp;0 |
-
-<div align="right"><a href="#contents">↑ Back to contents</a></div>
-
-## Files, Disk & System
-
-Manage files, free up space, and keep your Mac in order.
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
-| :-: | :-- | --: |
-| <img src="assets/icons/purge.png" width="44" height="44" alt="Purge icon"> | **[Purge](https://github.com/jithin-sabu/purge-app)**<br>Find caches, developer junk and large files, see what is safe to clean, and move it to the Trash.<br><sub>SwiftUI · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://purgemac.com) · [Download](https://github.com/jithin-sabu/purge-app/releases) · [Details](https://macnative.io/apps/purge)</sub><br>`brew install --cask purge` | ⭐&nbsp;2.3k |
-| <img src="assets/icons/caskhub.png" width="44" height="44" alt="CaskHub icon"> | **[CaskHub](https://github.com/alielsokary/CaskHub)**<br>Browse, install and manage Homebrew casks without the command line.<br><sub>SwiftUI · macOS 15.6+ · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/alielsokary/CaskHub/releases) · [Details](https://macnative.io/apps/caskhub)</sub><br>`brew install --cask caskhub` | ⭐&nbsp;1.6k |
-| <img src="assets/icons/airsync.png" width="44" height="44" alt="AirSync icon"> | **[AirSync](https://github.com/sameerasw/airsync-mac)**<br>Share clipboard, notifications and files between an Android phone and your Mac.<br><sub>SwiftUI · macOS 14.5+ · MPL-2.0 · Released Dec 2026</sub><br><sub>[Website](https://sameerasw.com/airsync) · [Download](https://github.com/sameerasw/airsync-mac/releases) · [Details](https://macnative.io/apps/airsync)</sub><br>`brew install --cask airsync` | ⭐&nbsp;939 |
-| <img src="assets/icons/strata-files.png" width="44" height="44" alt="Strata Files icon"> | **[Strata Files](https://github.com/cristipufu/strata-files)**<br>Manage files with plain-English search, real-time folder sizes and a visual disk usage map.<br><sub>SwiftUI · macOS 26+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://stratafiles.app/) · [Download](https://github.com/cristipufu/strata-files/releases) · [Details](https://macnative.io/apps/strata-files)</sub><br>`brew install --cask strata-files` | ⭐&nbsp;923 |
-| <img src="assets/icons/harbor.png" width="44" height="44" alt="Harbor icon"> | **[Harbor](https://github.com/thsnkhn/harbor)**<br>Download direct links, magnet links and torrents from one queue.<br><sub>SwiftUI · macOS 15.6+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://thsnkhn.github.io/harbor/) · [Download](https://github.com/thsnkhn/harbor/releases) · [Details](https://macnative.io/apps/harbor)</sub> | ⭐&nbsp;863 |
-| <img src="assets/icons/zen-folders.png" width="44" height="44" alt="Zen Folders icon"> | **[Zen Folders](https://github.com/SanketHiremath/zen_folders)**<br>Explore files in a Windows-style layout with tabs, split view, an address bar and previews.<br><sub>Swift · Apache-2.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/SanketHiremath/zen_folders/releases) · [Details](https://macnative.io/apps/zen-folders)</sub> | ⭐&nbsp;176 |
-| <img src="assets/icons/yummyorange.png" width="44" height="44" alt="YummyOrange icon"> | **[YummyOrange](https://github.com/furqan4545/yummyorange)**<br>Convert, edit or compress a file by dragging it onto a wheel that opens under your pointer.<br><sub>SwiftUI · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://yummyorange.com) · [Download](https://github.com/furqan4545/yummyorange/releases) · [Details](https://macnative.io/apps/yummyorange)</sub> | ⭐&nbsp;65 |
-| <img src="assets/icons/filetor.png" width="44" height="44" alt="Filetor icon"> | **[Filetor](https://github.com/davidpraznik/Filetor)**<br>Move files between two panes in a native file manager.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://davidpraznik.com/filetor/) · [Download](https://github.com/davidpraznik/Filetor/releases) · [Details](https://macnative.io/apps/filetor)</sub> | ⭐&nbsp;47 |
-| <img src="assets/icons/file-lock.png" width="44" height="44" alt="File Lock icon"> | **[File Lock](https://github.com/daniel-trackpad-apps/FileLock)**<br>Encrypt any file or folder and unlock it with Touch ID.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://daniel-trackpad-apps.github.io/FileLock/) · [Download](https://github.com/daniel-trackpad-apps/FileLock/releases) · [Details](https://macnative.io/apps/file-lock)</sub> | ⭐&nbsp;3 |
-
-<div align="right"><a href="#contents">↑ Back to contents</a></div>
-
-## Productivity & Reading
-
-Calendars, reminders, time zones, feeds and books.
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
-| :-: | :-- | --: |
-| <img src="assets/icons/netnewswire.png" width="44" height="44" alt="NetNewsWire icon"> | **[NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire)**<br>Read RSS feeds in a fast native reader with no ads or tracking.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://netnewswire.com) · [Download](https://github.com/Ranchero-Software/NetNewsWire/releases) · [Details](https://macnative.io/apps/netnewswire)</sub><br>`brew install --cask netnewswire` | ⭐&nbsp;11k |
 | <img src="assets/icons/itsycal.png" width="44" height="44" alt="Itsycal icon"> | **[Itsycal](https://github.com/sfsam/Itsycal)**<br>See your calendar and add events from a tiny menu bar app that works with macOS Calendar.<br><sub>AppKit · MIT</sub><br><sub>[Website](https://mowglii.com/itsycal/) · [Download](https://mowglii.com/itsycal/) · [Details](https://macnative.io/apps/itsycal)</sub><br>`brew install --cask itsycal` | ⭐&nbsp;4.1k |
 | <img src="assets/icons/clocker.png" width="44" height="44" alt="Clocker icon"> | **[Clocker](https://github.com/n0shake/clocker)**<br>Compare time zones and plan meetings across them from the menu bar.<br><sub>SwiftUI · macOS 14+ · MIT · Released May 2026</sub><br><sub>[Website](https://abhishekbanthia.com/clocker) · [Download](https://github.com/n0shake/clocker/releases) · [Details](https://macnative.io/apps/clocker)</sub><br>`brew install --cask clocker` | ⭐&nbsp;634 |
-| <img src="assets/icons/voxcarrel.png" width="44" height="44" alt="VoxCarrel icon"> | **[VoxCarrel](https://github.com/gemglobalventures/voxcarrel)**<br>Keep audiobooks, ebooks and comics in one library, stored in ordinary folders you control.<br><sub>Swift · AGPL-3.0 · Free, paid Pro · Released Dec 2026</sub><br><sub>[Website](https://voxcarrel.com) · [Download](https://github.com/gemglobalventures/voxcarrel/releases) · [Details](https://macnative.io/apps/voxcarrel)</sub> | ⭐&nbsp;12 |
 | <img src="assets/icons/spacedout.png" width="44" height="44" alt="SpacedOut icon"> | **[SpacedOut](https://github.com/gagankishoreint-glitch/SpacedOut)**<br>Get full-screen reminders you can't miss, synced with Apple Reminders and Calendar.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://gagankishoreint-glitch.github.io/SpacedOut/) · [Download](https://github.com/gagankishoreint-glitch/SpacedOut/releases) · [Details](https://macnative.io/apps/spacedout)</sub> | ⭐&nbsp;6 |
-| <img src="assets/icons/quikanva.png" width="44" height="44" alt="Quikanva icon"> | **[Quikanva](https://github.com/mikr13/quikanva)**<br>Open a sketch canvas with one shortcut for quick diagrams and hand-drawn notes that autosave.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/mikr13/quikanva/releases) · [Details](https://macnative.io/apps/quikanva)</sub> | ⭐&nbsp;4 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Notes & Markdown
+## Markdown Editors & Notes
 
-Write, read and organize plain-text files you own.
+Write and read plain-text files you own.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
@@ -166,78 +119,256 @@ Write, read and organize plain-text files you own.
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Photo, Video & Design
+## RSS Readers & Ebook Libraries
 
-Record the screen, edit media, pick colors and play video.
+Follow your favorite sites and organize your books.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
-| <img src="assets/icons/iina.png" width="44" height="44" alt="IINA icon"> | **[IINA](https://github.com/iina/iina)**<br>Play almost any video in a modern native player built on mpv.<br><sub>SwiftUI · macOS 11+ · GPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://iina.io) · [Download](https://github.com/iina/iina/releases) · [Details](https://macnative.io/apps/iina)</sub><br>`brew install --cask iina` | ⭐&nbsp;48k |
-| <img src="assets/icons/cap.png" width="44" height="44" alt="Cap icon"> | **[Cap](https://github.com/CapSoftware/Cap)**<br>Record, edit and share your screen with a link, and self-host it if you want to own the data.<br><sub>Rust · AGPL-3.0 · Free plan, paid cloud · Released Dec 2026</sub><br><sub>[Website](https://cap.so) · [Download](https://github.com/CapSoftware/Cap/releases) · [Details](https://macnative.io/apps/cap)</sub><br>`brew install --cask cap` | ⭐&nbsp;27k |
-| <img src="assets/icons/palmier-pro.png" width="44" height="44" alt="Palmier Pro icon"> | **[Palmier Pro](https://github.com/palmier-io/palmier-pro)**<br>Edit video on a timeline that Claude, Codex or Cursor can work on with you.<br><sub>SwiftUI · macOS 26+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://palmier.io) · [Download](https://github.com/palmier-io/palmier-pro/releases) · [Details](https://macnative.io/apps/palmier-pro)</sub><br>`brew install --cask palmier-pro` | ⭐&nbsp;15k |
-| <img src="assets/icons/quickrecorder.png" width="44" height="44" alt="QuickRecorder icon"> | **[QuickRecorder](https://github.com/lihaoyun6/QuickRecorder)**<br>Record a screen, window, app or region with system audio in a lightweight app.<br><sub>SwiftUI · macOS 12.3+ · AGPL-3.0 · Released Jun 2025</sub><br><sub>[Download](https://github.com/lihaoyun6/QuickRecorder/releases) · [Details](https://macnative.io/apps/quickrecorder)</sub> | ⭐&nbsp;8.9k |
-| <img src="assets/icons/gifski.png" width="44" height="44" alt="Gifski icon"> | **[Gifski](https://github.com/sindresorhus/Gifski)**<br>Turn videos into high-quality GIFs with smooth gradients and small file sizes.<br><sub>SwiftUI · MIT · Released Sep 2026</sub><br><sub>[Website](https://sindresorhus.com/gifski) · [Download](https://github.com/sindresorhus/Gifski/releases) · [Details](https://macnative.io/apps/gifski)</sub> | ⭐&nbsp;8.6k |
-| <img src="assets/icons/screendrop.svg" width="44" height="44" alt="Screendrop icon"> | **[Screendrop](https://github.com/fayazara/Screendrop)**<br>Take screenshots, record your screen and share clips from your own infrastructure.<br><sub>SwiftUI · macOS 26+ · CC0-1.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/fayazara/Screendrop/releases) · [Details](https://macnative.io/apps/screendrop)</sub><br>`brew install --cask screendrop` | ⭐&nbsp;2.7k |
-| <img src="assets/icons/pika.png" width="44" height="44" alt="Pika icon"> | **[Pika](https://github.com/superhighfives/pika)**<br>Pick any color on screen and copy it as Hex, RGB, HSB, HSL, LAB or OKLCH.<br><sub>SwiftUI · macOS 14+ · MIT · Released Nov 2026</sub><br><sub>[Website](https://superhighfives.com/pika) · [Download](https://github.com/superhighfives/pika/releases) · [Details](https://macnative.io/apps/pika)</sub><br>`brew install --cask pika` | ⭐&nbsp;2.6k |
+| <img src="assets/icons/netnewswire.png" width="44" height="44" alt="NetNewsWire icon"> | **[NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire)**<br>Read RSS feeds in a fast native reader with no ads or tracking.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://netnewswire.com) · [Download](https://github.com/Ranchero-Software/NetNewsWire/releases) · [Details](https://macnative.io/apps/netnewswire)</sub><br>`brew install --cask netnewswire` | ⭐&nbsp;11k |
+| <img src="assets/icons/voxcarrel.png" width="44" height="44" alt="VoxCarrel icon"> | **[VoxCarrel](https://github.com/gemglobalventures/voxcarrel)**<br>Keep audiobooks, ebooks and comics in one library, stored in ordinary folders you control.<br><sub>Swift · AGPL-3.0 · Free, paid Pro · Released Dec 2026</sub><br><sub>[Website](https://voxcarrel.com) · [Download](https://github.com/gemglobalventures/voxcarrel/releases) · [Details](https://macnative.io/apps/voxcarrel)</sub> | ⭐&nbsp;12 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Menu Bar Apps
+
+Tidy the menu bar and add useful tools to it.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/thaw.png" width="44" height="44" alt="Thaw icon"> | **[Thaw](https://github.com/thaw-app/Thaw)**<br>Hide, arrange and search menu bar items, with a floating bar for the ones you tuck away.<br><sub>SwiftUI · macOS 26+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/thaw-app/Thaw/releases) · [Details](https://macnative.io/apps/thaw)</sub><br>`brew install --cask thaw` | ⭐&nbsp;13k |
+| <img src="assets/icons/mactools.png" width="44" height="44" alt="MacTools icon"> | **[MacTools](https://github.com/mactools-app/MacTools)**<br>Get a collection of small menu bar tools behind one searchable command palette.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://mactools.ggbond.app) · [Download](https://github.com/mactools-app/MacTools/releases) · [Details](https://macnative.io/apps/mactools)</sub><br>`brew install --cask mactools` | ⭐&nbsp;1.5k |
+| <img src="assets/icons/batteryboi.png" width="44" height="44" alt="BatteryBoi icon"> | **[BatteryBoi](https://github.com/thebarbican19/BatteryBoi)**<br>See battery time left in hours and minutes, plus the charge of your Bluetooth accessories.<br><sub>SwiftUI · macOS 11+ · GPL-3.0 · Released Sep 2023</sub><br><sub>[Download](https://github.com/thebarbican19/BatteryBoi/releases) · [Details](https://macnative.io/apps/batteryboi)</sub> | ⭐&nbsp;871 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Notch Apps
+
+Put your MacBook's notch to work.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/ledge-2.png" width="44" height="44" alt="Ledge icon"> | **[Ledge](https://github.com/egemertbalcik/Ledge)**<br>Turn the notch into a panel for music, a focus timer, your next meeting, weather and notes.<br><sub>SwiftUI · macOS 15+ · GPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://ledgeapp.dev) · [Download](https://github.com/egemertbalcik/Ledge/releases) · [Details](https://macnative.io/apps/ledge-2)</sub> | ⭐&nbsp;31 |
+| <img src="assets/icons/visor.png" width="44" height="44" alt="Visor icon"> | **[Visor](https://github.com/apurvamukherjee/visor)**<br>Use the notch for music, lyrics, calendar, tasks and a file shelf.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://apurvamukherjee.github.io/visor/) · [Download](https://github.com/apurvamukherjee/visor/releases) · [Details](https://macnative.io/apps/visor)</sub> | ⭐&nbsp;6 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Dock, Wallpaper & Customization
+
+Change how your desktop looks and behaves.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
 | <img src="assets/icons/equinox.png" width="44" height="44" alt="Equinox icon"> | **[Equinox](https://github.com/rlxone/Equinox)**<br>Turn your photos into dynamic wallpapers that change with the time, the sun or dark mode.<br><sub>AppKit · macOS 12+ · MIT · Released Sep 2026</sub><br><sub>[Website](https://equinoxmac.com) · [Download](https://github.com/rlxone/Equinox/releases) · [Details](https://macnative.io/apps/equinox)</sub><br>`brew install --cask equinox` | ⭐&nbsp;2.2k |
-| <img src="assets/icons/imageflow.png" width="44" height="44" alt="ImageFlow icon"> | **[ImageFlow](https://github.com/dmbfm/imageflow)**<br>Edit images non-destructively by connecting more than 200 nodes.<br><sub>SwiftUI · macOS 26+ · AGPL-3.0 · Released Oct 2026</sub><br><sub>[Website](https://www.imageflowapp.com) · [Download](https://github.com/dmbfm/imageflow/releases) · [Details](https://macnative.io/apps/imageflow)</sub> | ⭐&nbsp;49 |
+| <img src="assets/icons/docky.png" width="44" height="44" alt="Docky icon"> | **[Docky](https://github.com/josejuanqm/docky)**<br>Replace the Dock with one you can lay out yourself, with live window previews, widgets and a Launchpad.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Oct 2026</sub><br><sub>[Website](https://getdocky.com) · [Download](https://github.com/josejuanqm/docky/releases) · [Details](https://macnative.io/apps/docky)</sub> | ⭐&nbsp;1.5k |
+| <img src="assets/icons/cybokron-dock-groups.png" width="44" height="44" alt="Cybokron Dock Groups icon"> | **[Cybokron Dock Groups](https://github.com/ercanatay/cybokron-dock-groups)**<br>Group apps and websites, then open, hide or quit each group from its own Dock icon.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://cybokron.com/dock-groups/) · [Download](https://github.com/ercanatay/cybokron-dock-groups/releases) · [Details](https://macnative.io/apps/cybokron-dock-groups)</sub> | ⭐&nbsp;16 |
+| <img src="assets/icons/charge-wave.png" width="44" height="44" alt="Charge Wave icon"> | **[Charge Wave](https://github.com/daniel-trackpad-apps/charge-wave)**<br>Play a water or physics animation beside the port when you plug in MagSafe.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://daniel-trackpad-apps.github.io/charge-wave/) · [Download](https://github.com/daniel-trackpad-apps/charge-wave/releases) · [Details](https://macnative.io/apps/charge-wave)</sub> | ⭐&nbsp;2 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Window Management & Displays
+
+Arrange windows and control external monitors.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/monitorcontrol.png" width="44" height="44" alt="MonitorControl icon"> | **[MonitorControl](https://github.com/MonitorControl/MonitorControl)**<br>Control the brightness and volume of external monitors with your keyboard or menu bar.<br><sub>SwiftUI · macOS 10.14+ · MIT · Released Sep 2026</sub><br><sub>[Website](https://monitorcontrol.app) · [Download](https://github.com/MonitorControl/MonitorControl/releases) · [Details](https://macnative.io/apps/monitorcontrol)</sub><br>`brew install --cask monitorcontrol` | ⭐&nbsp;35k |
+| <img src="assets/icons/gesture-window.png" width="44" height="44" alt="Gesture Window icon"> | **[Gesture Window](https://github.com/laszlo-farkas/gesture-window)**<br>Snap, maximize or minimize windows with trackpad gestures you choose.<br><sub>Swift · BSD-3-Clause · Released Dec 2026</sub><br><sub>[Website](https://laszlo-farkas.com/apps/gesture-window/) · [Download](https://github.com/laszlo-farkas/gesture-window/releases) · [Details](https://macnative.io/apps/gesture-window)</sub> | ⭐&nbsp;4 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Keyboard & Input Tools
+
+Switch layouts and control your Mac in other ways.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/remote-buddy.png" width="44" height="44" alt="Remote Buddy icon"> | **[Remote Buddy](https://github.com/zfdang/remote-buddy)**<br>Turn a Bluetooth remote into a voice input button and per-app shortcut controller.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://remote.zfdang.com/index.en.html) · [Download](https://github.com/zfdang/remote-buddy/releases) · [Details](https://macnative.io/apps/remote-buddy)</sub> | ⭐&nbsp;496 |
+| <img src="assets/icons/keyflag.png" width="44" height="44" alt="KeyFlag icon"> | **[KeyFlag](https://github.com/kurtcz/KeyFlag)**<br>See your current keyboard layout as a flag in the menu bar and by the cursor, remembered for each app.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/kurtcz/KeyFlag/releases) · [Details](https://macnative.io/apps/keyflag)</sub> | ⭐&nbsp;5 |
+| <img src="assets/icons/ezswitch.png" width="44" height="44" alt="EzSwitch icon"> | **[EzSwitch](https://github.com/alexrel/EzSwitch)**<br>Switch keyboard layouts with a tap, and fix text typed in the wrong layout with a double Shift.<br><sub>Swift · MIT · Released Nov 2026</sub><br><sub>[Website](https://alexrel.com/ezswitch) · [Download](https://github.com/alexrel/EzSwitch/releases) · [Details](https://macnative.io/apps/ezswitch)</sub> | ⭐&nbsp;0 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## File Managers
+
+Alternatives to Finder with more ways to browse.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/strata-files.png" width="44" height="44" alt="Strata Files icon"> | **[Strata Files](https://github.com/cristipufu/strata-files)**<br>Manage files with plain-English search, real-time folder sizes and a visual disk usage map.<br><sub>SwiftUI · macOS 26+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://stratafiles.app/) · [Download](https://github.com/cristipufu/strata-files/releases) · [Details](https://macnative.io/apps/strata-files)</sub><br>`brew install --cask strata-files` | ⭐&nbsp;923 |
+| <img src="assets/icons/zen-folders.png" width="44" height="44" alt="Zen Folders icon"> | **[Zen Folders](https://github.com/SanketHiremath/zen_folders)**<br>Explore files in a Windows-style layout with tabs, split view, an address bar and previews.<br><sub>Swift · Apache-2.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/SanketHiremath/zen_folders/releases) · [Details](https://macnative.io/apps/zen-folders)</sub> | ⭐&nbsp;176 |
+| <img src="assets/icons/filetor.png" width="44" height="44" alt="Filetor icon"> | **[Filetor](https://github.com/davidpraznik/Filetor)**<br>Move files between two panes in a native file manager.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://davidpraznik.com/filetor/) · [Download](https://github.com/davidpraznik/Filetor/releases) · [Details](https://macnative.io/apps/filetor)</sub> | ⭐&nbsp;47 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## File Sharing, Conversion & Encryption
+
+Download, sync, convert and protect files.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/airsync.png" width="44" height="44" alt="AirSync icon"> | **[AirSync](https://github.com/sameerasw/airsync-mac)**<br>Share clipboard, notifications and files between an Android phone and your Mac.<br><sub>SwiftUI · macOS 14.5+ · MPL-2.0 · Released Dec 2026</sub><br><sub>[Website](https://sameerasw.com/airsync) · [Download](https://github.com/sameerasw/airsync-mac/releases) · [Details](https://macnative.io/apps/airsync)</sub><br>`brew install --cask airsync` | ⭐&nbsp;939 |
+| <img src="assets/icons/harbor.png" width="44" height="44" alt="Harbor icon"> | **[Harbor](https://github.com/thsnkhn/harbor)**<br>Download direct links, magnet links and torrents from one queue.<br><sub>SwiftUI · macOS 15.6+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://thsnkhn.github.io/harbor/) · [Download](https://github.com/thsnkhn/harbor/releases) · [Details](https://macnative.io/apps/harbor)</sub> | ⭐&nbsp;863 |
+| <img src="assets/icons/yummyorange.png" width="44" height="44" alt="YummyOrange icon"> | **[YummyOrange](https://github.com/furqan4545/yummyorange)**<br>Convert, edit or compress a file by dragging it onto a wheel that opens under your pointer.<br><sub>SwiftUI · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://yummyorange.com) · [Download](https://github.com/furqan4545/yummyorange/releases) · [Details](https://macnative.io/apps/yummyorange)</sub> | ⭐&nbsp;65 |
+| <img src="assets/icons/file-lock.png" width="44" height="44" alt="File Lock icon"> | **[File Lock](https://github.com/daniel-trackpad-apps/FileLock)**<br>Encrypt any file or folder and unlock it with Touch ID.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://daniel-trackpad-apps.github.io/FileLock/) · [Download](https://github.com/daniel-trackpad-apps/FileLock/releases) · [Details](https://macnative.io/apps/file-lock)</sub> | ⭐&nbsp;3 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Disk Cleaners
+
+Find out what is filling your disk and clear it safely.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/purge.png" width="44" height="44" alt="Purge icon"> | **[Purge](https://github.com/jithin-sabu/purge-app)**<br>Find caches, developer junk and large files, see what is safe to clean, and move it to the Trash.<br><sub>SwiftUI · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://purgemac.com) · [Download](https://github.com/jithin-sabu/purge-app/releases) · [Details](https://macnative.io/apps/purge)</sub><br>`brew install --cask purge` | ⭐&nbsp;2.3k |
+| <img src="assets/icons/poo.png" width="44" height="44" alt="Poo icon"> | **[Poo](https://github.com/morajabi/poo)**<br>Find and safely clear build folders, caches, simulators and old agent worktrees that fill a developer's disk.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://poo.morajabi.com) · [Download](https://github.com/morajabi/poo/releases) · [Details](https://macnative.io/apps/poo)</sub> | ⭐&nbsp;839 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## App Installers & Inspectors
+
+Install Mac apps and look inside them.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/caskhub.png" width="44" height="44" alt="CaskHub icon"> | **[CaskHub](https://github.com/alielsokary/CaskHub)**<br>Browse, install and manage Homebrew casks without the command line.<br><sub>SwiftUI · macOS 15.6+ · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/alielsokary/CaskHub/releases) · [Details](https://macnative.io/apps/caskhub)</sub><br>`brew install --cask caskhub` | ⭐&nbsp;1.6k |
+| <img src="assets/icons/app-anatomy.png" width="44" height="44" alt="App Anatomy icon"> | **[App Anatomy](https://github.com/laszlo-farkas/app-anatomy)**<br>Inspect any installed Mac app: its bundle, signature, permissions and related files.<br><sub>Swift · BSD-3-Clause · Released Dec 2026</sub><br><sub>[Website](https://laszlo-farkas.com/apps/app-anatomy/) · [Download](https://github.com/laszlo-farkas/app-anatomy/releases) · [Details](https://macnative.io/apps/app-anatomy)</sub> | ⭐&nbsp;41 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Screenshots & Screen Recording
+
+Capture, annotate and share your screen.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/cap.png" width="44" height="44" alt="Cap icon"> | **[Cap](https://github.com/CapSoftware/Cap)**<br>Record, edit and share your screen with a link, and self-host it if you want to own the data.<br><sub>Rust · AGPL-3.0 · Free plan, paid cloud · Released Dec 2026</sub><br><sub>[Website](https://cap.so) · [Download](https://github.com/CapSoftware/Cap/releases) · [Details](https://macnative.io/apps/cap)</sub><br>`brew install --cask cap` | ⭐&nbsp;27k |
+| <img src="assets/icons/quickrecorder.png" width="44" height="44" alt="QuickRecorder icon"> | **[QuickRecorder](https://github.com/lihaoyun6/QuickRecorder)**<br>Record a screen, window, app or region with system audio in a lightweight app.<br><sub>SwiftUI · macOS 12.3+ · AGPL-3.0 · Released Jun 2025</sub><br><sub>[Download](https://github.com/lihaoyun6/QuickRecorder/releases) · [Details](https://macnative.io/apps/quickrecorder)</sub> | ⭐&nbsp;8.9k |
+| <img src="assets/icons/screendrop.svg" width="44" height="44" alt="Screendrop icon"> | **[Screendrop](https://github.com/fayazara/Screendrop)**<br>Take screenshots, record your screen and share clips from your own infrastructure.<br><sub>SwiftUI · macOS 26+ · CC0-1.0 · Released Dec 2026</sub><br><sub>[Download](https://github.com/fayazara/Screendrop/releases) · [Details](https://macnative.io/apps/screendrop)</sub><br>`brew install --cask screendrop` | ⭐&nbsp;2.7k |
 | <img src="assets/icons/skitchcraft.png" width="44" height="44" alt="SkitchCraft icon"> | **[SkitchCraft](https://github.com/ErwannRobin/SkitchCraft)**<br>Capture your screen, annotate it and share it, in the style of Skitch.<br><sub>Tauri · MIT · Released Dec 2026</sub><br><sub>[Website](https://skitchcraft.com) · [Download](https://github.com/ErwannRobin/SkitchCraft/releases) · [Details](https://macnative.io/apps/skitchcraft)</sub> | ⭐&nbsp;3 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Audio & Music
+## Video Players & Editors
 
-Per-app volume, music players, lyrics and dictation.
+Watch, edit and convert video.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/iina.png" width="44" height="44" alt="IINA icon"> | **[IINA](https://github.com/iina/iina)**<br>Play almost any video in a modern native player built on mpv.<br><sub>SwiftUI · macOS 11+ · GPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://iina.io) · [Download](https://github.com/iina/iina/releases) · [Details](https://macnative.io/apps/iina)</sub><br>`brew install --cask iina` | ⭐&nbsp;48k |
+| <img src="assets/icons/palmier-pro.png" width="44" height="44" alt="Palmier Pro icon"> | **[Palmier Pro](https://github.com/palmier-io/palmier-pro)**<br>Edit video on a timeline that Claude, Codex or Cursor can work on with you.<br><sub>SwiftUI · macOS 26+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://palmier.io) · [Download](https://github.com/palmier-io/palmier-pro/releases) · [Details](https://macnative.io/apps/palmier-pro)</sub><br>`brew install --cask palmier-pro` | ⭐&nbsp;15k |
+| <img src="assets/icons/gifski.png" width="44" height="44" alt="Gifski icon"> | **[Gifski](https://github.com/sindresorhus/Gifski)**<br>Turn videos into high-quality GIFs with smooth gradients and small file sizes.<br><sub>SwiftUI · MIT · Released Sep 2026</sub><br><sub>[Website](https://sindresorhus.com/gifski) · [Download](https://github.com/sindresorhus/Gifski/releases) · [Details](https://macnative.io/apps/gifski)</sub> | ⭐&nbsp;8.6k |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Design & Image Editing
+
+Pick colors, edit images and sketch ideas.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/pika.png" width="44" height="44" alt="Pika icon"> | **[Pika](https://github.com/superhighfives/pika)**<br>Pick any color on screen and copy it as Hex, RGB, HSB, HSL, LAB or OKLCH.<br><sub>SwiftUI · macOS 14+ · MIT · Released Nov 2026</sub><br><sub>[Website](https://superhighfives.com/pika) · [Download](https://github.com/superhighfives/pika/releases) · [Details](https://macnative.io/apps/pika)</sub><br>`brew install --cask pika` | ⭐&nbsp;2.6k |
+| <img src="assets/icons/imageflow.png" width="44" height="44" alt="ImageFlow icon"> | **[ImageFlow](https://github.com/dmbfm/imageflow)**<br>Edit images non-destructively by connecting more than 200 nodes.<br><sub>SwiftUI · macOS 26+ · AGPL-3.0 · Released Oct 2026</sub><br><sub>[Website](https://www.imageflowapp.com) · [Download](https://github.com/dmbfm/imageflow/releases) · [Details](https://macnative.io/apps/imageflow)</sub> | ⭐&nbsp;49 |
+| <img src="assets/icons/quikanva.png" width="44" height="44" alt="Quikanva icon"> | **[Quikanva](https://github.com/mikr13/quikanva)**<br>Open a sketch canvas with one shortcut for quick diagrams and hand-drawn notes that autosave.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Download](https://github.com/mikr13/quikanva/releases) · [Details](https://macnative.io/apps/quikanva)</sub> | ⭐&nbsp;4 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Volume & Sound Control
+
+Control the sound of each app.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
 | <img src="assets/icons/finetune.png" width="44" height="44" alt="FineTune icon"> | **[FineTune](https://github.com/ronitsingh10/FineTune)**<br>Set volume per app, play to several outputs at once and adjust a 10-band EQ from the menu bar.<br><sub>SwiftUI · macOS 15.4+ · GPL-3.0 · Released Jul 2026</sub><br><sub>[Download](https://github.com/ronitsingh10/FineTune/releases) · [Details](https://macnative.io/apps/finetune)</sub><br>`brew install --cask finetune` | ⭐&nbsp;11k |
-| <img src="assets/icons/lyrimuse.png" width="44" height="44" alt="Lyrimuse icon"> | **[Lyrimuse](https://github.com/Yudaotor/lyrimuse)**<br>Show word-synced lyrics on the desktop, in the menu bar or by the notch.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://yudaotor.github.io/lyrimuse/) · [Download](https://github.com/Yudaotor/lyrimuse/releases) · [Details](https://macnative.io/apps/lyrimuse)</sub> | ⭐&nbsp;655 |
-| <img src="assets/icons/macamp.png" width="44" height="44" alt="MacAmp icon"> | **[MacAmp](https://github.com/alexrel/macamp)**<br>Relive Winamp 2.95 on the Mac with classic skins, a 10-band EQ, playlists and radio.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://alexrel.com/macamp) · [Download](https://github.com/alexrel/macamp/releases) · [Details](https://macnative.io/apps/macamp)</sub> | ⭐&nbsp;339 |
-| <img src="assets/icons/icanhazmusic.png" width="44" height="44" alt="iCanHazMusic icon"> | **[iCanHazMusic](https://github.com/deseven/iCanHazMusic)**<br>Play local or Subsonic music collections in an old-school player that handles many formats.<br><sub>SwiftUI · macOS 15.4+ · AGPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://icanhazapps.d7.wtf/music) · [Download](https://github.com/deseven/iCanHazMusic/releases) · [Details](https://macnative.io/apps/icanhazmusic)</sub> | ⭐&nbsp;40 |
-| <img src="assets/icons/foxsay.png" width="44" height="44" alt="FoxSay icon"> | **[FoxSay](https://github.com/skulkworks/foxsay)**<br>Dictate into any app with on-device Parakeet or Whisper speech models.<br><sub>SwiftUI · macOS 14+ · Apache-2.0 · Released Sep 2026</sub><br><sub>[Website](https://skulkworks.dev/foxsay) · [Download](https://github.com/skulkworks/foxsay/releases) · [Details](https://macnative.io/apps/foxsay)</sub> | ⭐&nbsp;22 |
-| <img src="assets/icons/glidify.png" width="44" height="44" alt="Glidify icon"> | **[Glidify](https://github.com/qupe/Glidify)**<br>Listen to Spotify in a native client with translated lyrics and a 6-band EQ.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://glidify.de) · [Download](https://github.com/qupe/Glidify/releases) · [Details](https://macnative.io/apps/glidify)</sub> | ⭐&nbsp;22 |
 | <img src="assets/icons/soundpane.png" width="44" height="44" alt="Soundpane icon"> | **[Soundpane](https://github.com/laszlo-farkas/soundpane)**<br>Set the volume and audio output of each app from the menu bar.<br><sub>Swift · BSD-3-Clause · Released Dec 2026</sub><br><sub>[Website](https://laszlo-farkas.com/apps/soundpane/) · [Download](https://github.com/laszlo-farkas/soundpane/releases) · [Details](https://macnative.io/apps/soundpane)</sub> | ⭐&nbsp;10 |
-| <img src="assets/icons/oralo-ai-teleprompter.png" width="44" height="44" alt="Oralo icon"> | **[Oralo](https://github.com/CH563/oralo)**<br>Read from a teleprompter that follows your voice, processed on your device.<br><sub>Swift · MIT · Released Nov 2026</sub><br><sub>[Website](https://oralo.fun) · [Download](https://github.com/CH563/oralo/releases) · [Details](https://macnative.io/apps/oralo-ai-teleprompter)</sub> | ⭐&nbsp;7 |
 | <img src="assets/icons/pitchtap.png" width="44" height="44" alt="PitchTap icon"> | **[PitchTap](https://github.com/gkudva96/pitchtap)**<br>Shift the pitch of any app's audio live without changing its tempo.<br><sub>Swift · GPL-3.0 · Released Oct 2026</sub><br><sub>[Website](https://gkudva96.github.io/pitchtap/) · [Download](https://github.com/gkudva96/pitchtap/releases) · [Details](https://macnative.io/apps/pitchtap)</sub> | ⭐&nbsp;5 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Developer Tools
+## Music Players & Lyrics
 
-Editors, terminals, Git, databases and device tools.
+Play your music and follow the words.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/lyrimuse.png" width="44" height="44" alt="Lyrimuse icon"> | **[Lyrimuse](https://github.com/Yudaotor/lyrimuse)**<br>Show word-synced lyrics on the desktop, in the menu bar or by the notch.<br><sub>SwiftUI · macOS 14+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://yudaotor.github.io/lyrimuse/) · [Download](https://github.com/Yudaotor/lyrimuse/releases) · [Details](https://macnative.io/apps/lyrimuse)</sub> | ⭐&nbsp;655 |
+| <img src="assets/icons/macamp.png" width="44" height="44" alt="MacAmp icon"> | **[MacAmp](https://github.com/alexrel/macamp)**<br>Relive Winamp 2.95 on the Mac with classic skins, a 10-band EQ, playlists and radio.<br><sub>SwiftUI · macOS 14+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://alexrel.com/macamp) · [Download](https://github.com/alexrel/macamp/releases) · [Details](https://macnative.io/apps/macamp)</sub> | ⭐&nbsp;339 |
+| <img src="assets/icons/icanhazmusic.png" width="44" height="44" alt="iCanHazMusic icon"> | **[iCanHazMusic](https://github.com/deseven/iCanHazMusic)**<br>Play local or Subsonic music collections in an old-school player that handles many formats.<br><sub>SwiftUI · macOS 15.4+ · AGPL-3.0 · Released Nov 2026</sub><br><sub>[Website](https://icanhazapps.d7.wtf/music) · [Download](https://github.com/deseven/iCanHazMusic/releases) · [Details](https://macnative.io/apps/icanhazmusic)</sub> | ⭐&nbsp;40 |
+| <img src="assets/icons/glidify.png" width="44" height="44" alt="Glidify icon"> | **[Glidify](https://github.com/qupe/Glidify)**<br>Listen to Spotify in a native client with translated lyrics and a 6-band EQ.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://glidify.de) · [Download](https://github.com/qupe/Glidify/releases) · [Details](https://macnative.io/apps/glidify)</sub> | ⭐&nbsp;22 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Dictation & Teleprompters
+
+Type with your voice or read while you speak.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/foxsay.png" width="44" height="44" alt="FoxSay icon"> | **[FoxSay](https://github.com/skulkworks/foxsay)**<br>Dictate into any app with on-device Parakeet or Whisper speech models.<br><sub>SwiftUI · macOS 14+ · Apache-2.0 · Released Sep 2026</sub><br><sub>[Website](https://skulkworks.dev/foxsay) · [Download](https://github.com/skulkworks/foxsay/releases) · [Details](https://macnative.io/apps/foxsay)</sub> | ⭐&nbsp;22 |
+| <img src="assets/icons/oralo-ai-teleprompter.png" width="44" height="44" alt="Oralo icon"> | **[Oralo](https://github.com/CH563/oralo)**<br>Read from a teleprompter that follows your voice, processed on your device.<br><sub>Swift · MIT · Released Nov 2026</sub><br><sub>[Website](https://oralo.fun) · [Download](https://github.com/CH563/oralo/releases) · [Details](https://macnative.io/apps/oralo-ai-teleprompter)</sub> | ⭐&nbsp;7 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Code Editors & Terminals
+
+Write code and run commands.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
 | <img src="assets/icons/zed.png" width="44" height="44" alt="Zed icon"> | **[Zed](https://github.com/zed-industries/zed)**<br>Write code in a fast, GPU-accelerated editor with real-time collaboration, from the team behind Atom.<br><sub>Rust · macOS 12+ · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://zed.dev) · [Download](https://github.com/zed-industries/zed/releases) · [Details](https://macnative.io/apps/zed)</sub><br>`brew install --cask zed` | ⭐&nbsp;98k |
 | <img src="assets/icons/ghostty.png" width="44" height="44" alt="Ghostty icon"> | **[Ghostty](https://github.com/ghostty-org/ghostty)**<br>Work in a GPU-accelerated terminal with native macOS windows, tabs and shortcuts.<br><sub>SwiftUI + Zig · macOS 13+ · MIT</sub><br><sub>[Website](https://ghostty.org) · [Download](https://ghostty.org) · [Details](https://macnative.io/apps/ghostty)</sub><br>`brew install --cask ghostty` | ⭐&nbsp;66k |
 | <img src="assets/icons/codeedit.png" width="44" height="44" alt="CodeEdit icon"> | **[CodeEdit](https://github.com/CodeEditApp/CodeEdit)**<br>Edit code in a native Swift editor designed to feel at home on the Mac. Still in active development.<br><sub>SwiftUI · macOS 13+ · MIT · Released Aug 2025</sub><br><sub>[Website](https://codeedit.app) · [Download](https://github.com/CodeEditApp/CodeEdit/releases) · [Details](https://macnative.io/apps/codeedit)</sub><br>`brew install --cask codeedit` | ⭐&nbsp;23k |
-| <img src="assets/icons/tablepro.png" width="44" height="44" alt="TablePro icon"> | **[TablePro](https://github.com/TableProApp/TablePro)**<br>Query PostgreSQL, MySQL, SQLite, MongoDB, Redis and more from one native database client.<br><sub>SwiftUI · macOS 13+ · AGPL-3.0 · Free core, paid plans · Released Dec 2026</sub><br><sub>[Website](https://tablepro.app) · [Download](https://github.com/TableProApp/TablePro/releases) · [Details](https://macnative.io/apps/tablepro)</sub><br>`brew install --cask tablepro` | ⭐&nbsp;6.7k |
-| <img src="assets/icons/portkiller.svg" width="44" height="44" alt="PortKiller icon"> | **[PortKiller](https://github.com/productdevbook/port-killer)**<br>See every open port, kill the process behind it, and manage Kubernetes forwards and Cloudflare Tunnels.<br><sub>SwiftUI · macOS 15+ · MIT · Released Oct 2026</sub><br><sub>[Download](https://github.com/productdevbook/port-killer/releases) · [Details](https://macnative.io/apps/portkiller)</sub><br>`brew install --cask portkiller` | ⭐&nbsp;5.2k |
-| <img src="assets/icons/repobar.png" width="44" height="44" alt="RepoBar icon"> | **[RepoBar](https://github.com/steipete/RepoBar)**<br>Follow CI runs, issues, pull requests and releases for your GitHub repos from the menu bar.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://repo.bar) · [Download](https://github.com/steipete/RepoBar/releases) · [Details](https://macnative.io/apps/repobar)</sub><br>`brew install --cask repobar` | ⭐&nbsp;2.2k |
-| <img src="assets/icons/poo.png" width="44" height="44" alt="Poo icon"> | **[Poo](https://github.com/morajabi/poo)**<br>Find and safely clear build folders, caches, simulators and old agent worktrees that fill a developer's disk.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://poo.morajabi.com) · [Download](https://github.com/morajabi/poo/releases) · [Details](https://macnative.io/apps/poo)</sub> | ⭐&nbsp;839 |
-| <img src="assets/icons/diffcode.png" width="44" height="44" alt="DiffCode icon"> | **[DiffCode](https://github.com/ihou/DiffCode)**<br>Review Git changes side by side and commit them line by line in a lightweight native app.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://ihou.github.io/DiffCode/) · [Download](https://github.com/ihou/DiffCode/releases) · [Details](https://macnative.io/apps/diffcode)</sub><br>`brew install --cask diffcode` | ⭐&nbsp;522 |
-| <img src="assets/icons/device-hub-pro.png" width="44" height="44" alt="Device Hub Pro icon"> | **[Device Hub Pro](https://github.com/gitemre/device-hub-pro)**<br>Run Android emulators, Android phones and iOS simulators side by side in one window.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://gitemre.github.io/device-hub-pro) · [Download](https://github.com/gitemre/device-hub-pro/releases) · [Details](https://macnative.io/apps/device-hub-pro)</sub> | ⭐&nbsp;235 |
-| <img src="assets/icons/app-anatomy.png" width="44" height="44" alt="App Anatomy icon"> | **[App Anatomy](https://github.com/laszlo-farkas/app-anatomy)**<br>Inspect any installed Mac app: its bundle, signature, permissions and related files.<br><sub>Swift · BSD-3-Clause · Released Dec 2026</sub><br><sub>[Website](https://laszlo-farkas.com/apps/app-anatomy/) · [Download](https://github.com/laszlo-farkas/app-anatomy/releases) · [Details](https://macnative.io/apps/app-anatomy)</sub> | ⭐&nbsp;41 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## AI & Automation
+## Git & GitHub Tools
 
-Run models locally and let agents work with your Mac.
+Review changes and keep up with your repos.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/repobar.png" width="44" height="44" alt="RepoBar icon"> | **[RepoBar](https://github.com/steipete/RepoBar)**<br>Follow CI runs, issues, pull requests and releases for your GitHub repos from the menu bar.<br><sub>Swift · MIT · Released Dec 2026</sub><br><sub>[Website](https://repo.bar) · [Download](https://github.com/steipete/RepoBar/releases) · [Details](https://macnative.io/apps/repobar)</sub><br>`brew install --cask repobar` | ⭐&nbsp;2.2k |
+| <img src="assets/icons/diffcode.png" width="44" height="44" alt="DiffCode icon"> | **[DiffCode](https://github.com/ihou/DiffCode)**<br>Review Git changes side by side and commit them line by line in a lightweight native app.<br><sub>Swift · GPL-3.0 · Released Dec 2026</sub><br><sub>[Website](https://ihou.github.io/DiffCode/) · [Download](https://github.com/ihou/DiffCode/releases) · [Details](https://macnative.io/apps/diffcode)</sub><br>`brew install --cask diffcode` | ⭐&nbsp;522 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Database, Port & Device Tools
+
+Query data, free up ports and test on devices.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/tablepro.png" width="44" height="44" alt="TablePro icon"> | **[TablePro](https://github.com/TableProApp/TablePro)**<br>Query PostgreSQL, MySQL, SQLite, MongoDB, Redis and more from one native database client.<br><sub>SwiftUI · macOS 13+ · AGPL-3.0 · Free core, paid plans · Released Dec 2026</sub><br><sub>[Website](https://tablepro.app) · [Download](https://github.com/TableProApp/TablePro/releases) · [Details](https://macnative.io/apps/tablepro)</sub><br>`brew install --cask tablepro` | ⭐&nbsp;6.7k |
+| <img src="assets/icons/portkiller.svg" width="44" height="44" alt="PortKiller icon"> | **[PortKiller](https://github.com/productdevbook/port-killer)**<br>See every open port, kill the process behind it, and manage Kubernetes forwards and Cloudflare Tunnels.<br><sub>SwiftUI · macOS 15+ · MIT · Released Oct 2026</sub><br><sub>[Download](https://github.com/productdevbook/port-killer/releases) · [Details](https://macnative.io/apps/portkiller)</sub><br>`brew install --cask portkiller` | ⭐&nbsp;5.2k |
+| <img src="assets/icons/device-hub-pro.png" width="44" height="44" alt="Device Hub Pro icon"> | **[Device Hub Pro](https://github.com/gitemre/device-hub-pro)**<br>Run Android emulators, Android phones and iOS simulators side by side in one window.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://gitemre.github.io/device-hub-pro) · [Download](https://github.com/gitemre/device-hub-pro/releases) · [Details](https://macnative.io/apps/device-hub-pro)</sub> | ⭐&nbsp;235 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Local AI & Multi-Agent Apps
+
+Run models on your Mac and work with several agents.
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
 | :-: | :-- | --: |
 | <img src="assets/icons/osaurus.png" width="44" height="44" alt="Osaurus icon"> | **[Osaurus](https://github.com/osaurus-ai/osaurus)**<br>Run AI agents with local MLX models or your own cloud keys, and keep their memory, tools and context on your Mac.<br><sub>SwiftUI · macOS 15+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://osaurus.ai) · [Download](https://github.com/osaurus-ai/osaurus/releases) · [Details](https://macnative.io/apps/osaurus)</sub><br>`brew install --cask osaurus` | ⭐&nbsp;8.4k |
 | <img src="assets/icons/apfel.png" width="44" height="44" alt="Apfel icon"> | **[Apfel](https://github.com/Arthur-Ficial/apfel)**<br>Use the on-device Apple Intelligence model from a command line, a chat window or an OpenAI-compatible server.<br><sub>Swift · MIT · Released Nov 2026</sub><br><sub>[Website](https://apfel.franzai.com) · [Download](https://github.com/Arthur-Ficial/apfel/releases) · [Details](https://macnative.io/apps/apfel)</sub> | ⭐&nbsp;6.7k |
-| <img src="assets/icons/television.png" width="44" height="44" alt="Television icon"> | **[Television](https://github.com/telepath-computer/television)**<br>Give your AI agent a canvas where it can place and update documents, charts and live web pages.<br><sub>Electron · MIT</sub><br><sub>[Website](https://television.run/) · [Download](https://television.run/) · [Details](https://macnative.io/apps/television)</sub> | ⭐&nbsp;315 |
-| <img src="assets/icons/yalqen.png" width="44" height="44" alt="Yalqen icon"> | **[Yalqen](https://github.com/YSamed/yalqen)**<br>Browse with Claude Code, Codex and Gemini built in to fix page errors and check the results in your tabs.<br><sub>Electron · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://yalqen.com/) · [Download](https://github.com/YSamed/yalqen/releases) · [Details](https://macnative.io/apps/yalqen)</sub> | ⭐&nbsp;152 |
-| <img src="assets/icons/mac-mcp.png" width="44" height="44" alt="Mac MCP icon"> | **[Mac MCP](https://github.com/bulutarkan/mac-mcp)**<br>Let AI agents work with your Mac apps, files, terminal and browsers from a menu bar MCP server.<br><sub>Swift · MIT · Released Oct 2026</sub><br><sub>[Website](https://bulutarkan.github.io/mac-mcp/) · [Download](https://github.com/bulutarkan/mac-mcp/releases) · [Details](https://macnative.io/apps/mac-mcp)</sub> | ⭐&nbsp;107 |
 | <img src="assets/icons/tedcub.png" width="44" height="44" alt="Tedcub icon"> | **[Tedcub](https://github.com/hooosberg/tedcub)**<br>Put several AI agents in one room and watch token costs live in a local-first workspace.<br><sub>Swift + web UI · MIT · Released Dec 2026</sub><br><sub>[Website](https://tedcub.hooosberg.com/) · [Download](https://github.com/hooosberg/tedcub/releases) · [Details](https://macnative.io/apps/tedcub)</sub> | ⭐&nbsp;24 |
 
 <div align="right"><a href="#contents">↑ Back to contents</a></div>
 
-## Coding Agent Companions
+## AI Agent Tools
+
+Give agents a browser, a canvas or access to your Mac.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Stars |
+| :-: | :-- | --: |
+| <img src="assets/icons/television.png" width="44" height="44" alt="Television icon"> | **[Television](https://github.com/telepath-computer/television)**<br>Give your AI agent a canvas where it can place and update documents, charts and live web pages.<br><sub>Electron · MIT</sub><br><sub>[Website](https://television.run/) · [Download](https://television.run/) · [Details](https://macnative.io/apps/television)</sub> | ⭐&nbsp;315 |
+| <img src="assets/icons/yalqen.png" width="44" height="44" alt="Yalqen icon"> | **[Yalqen](https://github.com/YSamed/yalqen)**<br>Browse with Claude Code, Codex and Gemini built in to fix page errors and check the results in your tabs.<br><sub>Electron · macOS 13+ · MIT · Released Dec 2026</sub><br><sub>[Website](https://yalqen.com/) · [Download](https://github.com/YSamed/yalqen/releases) · [Details](https://macnative.io/apps/yalqen)</sub> | ⭐&nbsp;152 |
+| <img src="assets/icons/mac-mcp.png" width="44" height="44" alt="Mac MCP icon"> | **[Mac MCP](https://github.com/bulutarkan/mac-mcp)**<br>Let AI agents work with your Mac apps, files, terminal and browsers from a menu bar MCP server.<br><sub>Swift · MIT · Released Oct 2026</sub><br><sub>[Website](https://bulutarkan.github.io/mac-mcp/) · [Download](https://github.com/bulutarkan/mac-mcp/releases) · [Details](https://macnative.io/apps/mac-mcp)</sub> | ⭐&nbsp;107 |
+
+<div align="right"><a href="#contents">↑ Back to contents</a></div>
+
+## Coding Agent Monitors & Terminals
 
 Keep an eye on Claude Code, Codex and other coding agents.
 

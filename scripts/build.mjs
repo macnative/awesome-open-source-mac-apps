@@ -41,6 +41,9 @@ for (const app of apps) {
   if ((app.description ?? "").length > 130) fail("description must be 130 characters or fewer");
   if (/[|<>\n]/.test(`${app.name}${app.description}`)) fail("name and description can't contain |, < or >");
 }
+for (const c of categories) {
+  if (!apps.some((a) => a.category === c.id)) errors.push(`category "${c.id}" has no apps`);
+}
 if (errors.length) {
   console.error(`Invalid data:\n- ${errors.join("\n- ")}`);
   process.exit(1);
@@ -94,6 +97,13 @@ const alternativeRows = [...alternatives].sort(([a], [b]) => a.localeCompare(b))
   return `| ${paid} | ${options.map((a) => `**${link(a)}**`).join(", ")} | ${compare} |`;
 });
 
+// Contents: one row per group, each category linked with its app count.
+const contents = [...new Set(categories.map((c) => c.group))].map((group) => {
+  const links = categories.filter((c) => c.group === group)
+    .map((c) => `${c.emoji} [${c.name}](${anchor(c)}) <sub>${inCategory(c).length}</sub>`);
+  return `| **${group}** | ${links.join("<br>")} |`;
+});
+
 const top = [...open].sort(byStars).slice(0, 10);
 const brewCount = open.filter((a) => a.homebrew).length;
 
@@ -115,9 +125,9 @@ A curated list of **${open.length} open source Mac apps** you can install today,
 
 ## Contents
 
-| Category | Apps | Start with |
-| :-- | :-: | :-- |
-${categories.map((c) => `| ${c.emoji} [${c.name}](${anchor(c)}) | ${inCategory(c).length} | ${inCategory(c).slice(0, 3).map((a) => a.name).join(", ")} |`).join("\n")}
+| | Categories |
+| :-- | :-- |
+${contents.join("\n")}
 
 More: [Free alternatives](#free-alternatives-to-paid-mac-apps) · [Most starred](#most-starred) · [FAQ](#faq) · [Contributing](#contributing)
 
