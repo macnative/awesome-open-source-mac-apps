@@ -1,0 +1,14 @@
+[
+  { "id": "launch", "name": "Launchers & Clipboard", "emoji": "🚀", "intro": "Open anything from the keyboard and get back what you copied." },
+  { "id": "menubar", "name": "Menu Bar, Notch & Dock", "emoji": "🧭", "intro": "Tidy the menu bar, put the notch to work, or rethink the Dock." },
+  { "id": "display", "name": "Windows, Display & Input", "emoji": "🖥️", "intro": "Control windows, external monitors, keyboards and trackpads." },
+  { "id": "files", "name": "Files, Disk & System", "emoji": "🗂️", "intro": "Manage files, free up space, and keep your Mac in order." },
+  { "id": "prod", "name": "Productivity & Reading", "emoji": "📅", "intro": "Calendars, reminders, time zones, feeds and books." },
+  { "id": "write", "name": "Notes & Markdown", "emoji": "📝", "intro": "Write, read and organize plain-text files you own." },
+  { "id": "media", "name": "Photo, Video & Design", "emoji": "🎬", "intro": "Record the screen, edit media, pick colors and play video." },
+  { "id": "audio", "name": "Audio & Music", "emoji": "🎧", "intro": "Per-app volume, music players, lyrics and dictation." },
+  { "id": "dev", "name": "Developer Tools", "emoji": "🛠️", "intro": "Editors, terminals, Git, databases and device tools." },
+  { "id": "ai", "name": "AI & Automation", "emoji": "✨", "intro": "Run models locally and let agents work with your Mac." },
+  { "id": "agents", "name": "Coding Agent Companions", "emoji": "🤖", "intro": "Keep an eye on Claude Code, Codex and other coding agents." },
+  { "id": "source", "name": "Source-Available Apps", "emoji": "🔎", "intro": "You can read the code of these apps, but their licenses restrict how you use it, so they are **not open source** under the [OSI definition](https://opensource.org/osd). Check the license before you reuse the code." }
+]

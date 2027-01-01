@@ -1,0 +1,13 @@
+name: Report a problem
+description: Broken link, abandoned app, wrong license or other mistake
+title: "Fix: "
+labels: [fix]
+body:
+  - type: input
+    id: app
+    attributes: { label: Which app? }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: What's wrong? }
+    validations: { required: true }

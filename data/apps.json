@@ -1,0 +1,1627 @@
+{
+  "updated": "2027-01-01",
+  "apps": [
+    {
+      "slug": "osaurus",
+      "name": "Osaurus",
+      "description": "Run AI agents with local MLX models or your own cloud keys, and keep their memory, tools and context on your Mac.",
+      "category": "ai",
+      "repo": "osaurus-ai/osaurus",
+      "website": "https://osaurus.ai",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": "osaurus",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 8367,
+      "latestRelease": {
+        "tag": "1.0.25",
+        "date": "2026-12-22"
+      },
+      "icon": "assets/icons/osaurus.png"
+    },
+    {
+      "slug": "apfel",
+      "name": "Apfel",
+      "description": "Use the on-device Apple Intelligence model from a command line, a chat window or an OpenAI-compatible server.",
+      "category": "ai",
+      "repo": "Arthur-Ficial/apfel",
+      "website": "https://apfel.franzai.com",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 6685,
+      "latestRelease": {
+        "tag": "v1.20.0",
+        "date": "2026-11-24"
+      },
+      "icon": "assets/icons/apfel.png"
+    },
+    {
+      "slug": "television",
+      "name": "Television",
+      "description": "Give your AI agent a canvas where it can place and update documents, charts and live web pages.",
+      "category": "ai",
+      "repo": "telepath-computer/television",
+      "website": "https://television.run/",
+      "license": "MIT",
+      "builtWith": "Electron",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 315,
+      "latestRelease": null,
+      "icon": "assets/icons/television.png"
+    },
+    {
+      "slug": "yalqen",
+      "name": "Yalqen",
+      "description": "Browse with Claude Code, Codex and Gemini built in to fix page errors and check the results in your tabs.",
+      "category": "ai",
+      "repo": "YSamed/yalqen",
+      "website": "https://yalqen.com/",
+      "license": "MIT",
+      "builtWith": "Electron",
+      "minMacOS": "13",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 152,
+      "latestRelease": {
+        "tag": "v0.5.36",
+        "date": "2026-12-31"
+      },
+      "icon": "assets/icons/yalqen.png"
+    },
+    {
+      "slug": "mac-mcp",
+      "name": "Mac MCP",
+      "description": "Let AI agents work with your Mac apps, files, terminal and browsers from a menu bar MCP server.",
+      "category": "ai",
+      "repo": "bulutarkan/mac-mcp",
+      "website": "https://bulutarkan.github.io/mac-mcp/",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 107,
+      "latestRelease": {
+        "tag": "v2.3.1-r5",
+        "date": "2026-10-28"
+      },
+      "icon": "assets/icons/mac-mcp.png"
+    },
+    {
+      "slug": "tedcub",
+      "name": "Tedcub",
+      "description": "Put several AI agents in one room and watch token costs live in a local-first workspace.",
+      "category": "ai",
+      "repo": "hooosberg/tedcub",
+      "website": "https://tedcub.hooosberg.com/",
+      "license": "MIT",
+      "builtWith": "Swift + web UI",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 24,
+      "latestRelease": {
+        "tag": "v0.1.51",
+        "date": "2026-12-29"
+      },
+      "icon": "assets/icons/tedcub.png"
+    },
+    {
+      "slug": "perch",
+      "name": "Perch",
+      "description": "See in the notch when Claude Code, Codex, OpenCode or pi finishes or needs you, then answer or jump back.",
+      "category": "agents",
+      "repo": "asafofer/perch",
+      "website": "https://perchapp.dev",
+      "license": "MIT",
+      "builtWith": "AppKit",
+      "minMacOS": "15",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 53,
+      "latestRelease": {
+        "tag": "v0.5.6",
+        "date": "2026-11-16"
+      },
+      "icon": "assets/icons/perch.png"
+    },
+    {
+      "slug": "lunavect",
+      "name": "Lunavect",
+      "description": "See from the menu bar which Claude Code or Codex session needs your attention.",
+      "category": "agents",
+      "repo": "lovach/Lunavect",
+      "website": "https://lovach.github.io/Lunavect/",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 51,
+      "latestRelease": {
+        "tag": "v0.3.0",
+        "date": "2026-11-18"
+      },
+      "icon": "assets/icons/lunavect.png"
+    },
+    {
+      "slug": "notchme",
+      "name": "Notchme",
+      "description": "Approve permissions and answer coding agent questions from the notch, without opening the terminal.",
+      "category": "agents",
+      "repo": "capybara-brain346/notchme",
+      "website": "https://notchme.xyz",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 9,
+      "latestRelease": {
+        "tag": "v0.7.0",
+        "date": "2026-12-27"
+      },
+      "icon": "assets/icons/notchme.png"
+    },
+    {
+      "slug": "pulse",
+      "name": "Pulse",
+      "description": "Track Claude, Codex, Grok and Antigravity usage with floating rings on your desktop.",
+      "category": "agents",
+      "repo": "tommyent/pulse",
+      "website": "https://tommyent.github.io/pulse/",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 4,
+      "latestRelease": {
+        "tag": "v0.10.0",
+        "date": "2026-12-29"
+      },
+      "icon": "assets/icons/pulse.png"
+    },
+    {
+      "slug": "rin",
+      "name": "Rin",
+      "description": "Drop a Claude Code terminal down from the menu bar with tabs that survive restarts.",
+      "category": "agents",
+      "repo": "exata531/Rin",
+      "website": "https://petermei.com/rin",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 1,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "date": "2026-08-09"
+      },
+      "icon": "assets/icons/rin.png"
+    },
+    {
+      "slug": "zed",
+      "name": "Zed",
+      "description": "Write code in a fast, GPU-accelerated editor with real-time collaboration, from the team behind Atom.",
+      "category": "dev",
+      "repo": "zed-industries/zed",
+      "website": "https://zed.dev",
+      "license": "GPL-3.0",
+      "builtWith": "Rust",
+      "minMacOS": "12",
+      "homebrew": "zed",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Sublime Text"
+      ],
+      "stars": 97973,
+      "latestRelease": {
+        "tag": "v1.33.0",
+        "date": "2026-12-16"
+      },
+      "icon": "assets/icons/zed.png"
+    },
+    {
+      "slug": "ghostty",
+      "name": "Ghostty",
+      "description": "Work in a GPU-accelerated terminal with native macOS windows, tabs and shortcuts.",
+      "category": "dev",
+      "repo": "ghostty-org/ghostty",
+      "website": "https://ghostty.org",
+      "license": "MIT",
+      "builtWith": "SwiftUI + Zig",
+      "minMacOS": "13",
+      "homebrew": "ghostty",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Warp"
+      ],
+      "stars": 65627,
+      "latestRelease": null,
+      "icon": "assets/icons/ghostty.png"
+    },
+    {
+      "slug": "codeedit",
+      "name": "CodeEdit",
+      "description": "Edit code in a native Swift editor designed to feel at home on the Mac. Still in active development.",
+      "category": "dev",
+      "repo": "CodeEditApp/CodeEdit",
+      "website": "https://codeedit.app",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "13",
+      "homebrew": "codeedit",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Sublime Text"
+      ],
+      "stars": 23170,
+      "latestRelease": {
+        "tag": "v0.3.6",
+        "date": "2025-08-26"
+      },
+      "icon": "assets/icons/codeedit.png"
+    },
+    {
+      "slug": "tablepro",
+      "name": "TablePro",
+      "description": "Query PostgreSQL, MySQL, SQLite, MongoDB, Redis and more from one native database client.",
+      "category": "dev",
+      "repo": "TableProApp/TablePro",
+      "website": "https://tablepro.app",
+      "license": "AGPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "13",
+      "homebrew": "tablepro",
+      "pricing": "Free core, paid plans",
+      "alternativeTo": [],
+      "stars": 6745,
+      "latestRelease": {
+        "tag": "v0.93.1",
+        "date": "2026-12-30"
+      },
+      "icon": "assets/icons/tablepro.png"
+    },
+    {
+      "slug": "portkiller",
+      "name": "PortKiller",
+      "description": "See every open port, kill the process behind it, and manage Kubernetes forwards and Cloudflare Tunnels.",
+      "category": "dev",
+      "repo": "productdevbook/port-killer",
+      "website": null,
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": "portkiller",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 5202,
+      "latestRelease": {
+        "tag": "v3.4.0",
+        "date": "2026-10-15"
+      },
+      "icon": "assets/icons/portkiller.svg"
+    },
+    {
+      "slug": "repobar",
+      "name": "RepoBar",
+      "description": "Follow CI runs, issues, pull requests and releases for your GitHub repos from the menu bar.",
+      "category": "dev",
+      "repo": "steipete/RepoBar",
+      "website": "https://repo.bar",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": "repobar",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 2243,
+      "latestRelease": {
+        "tag": "v0.13.2",
+        "date": "2026-12-25"
+      },
+      "icon": "assets/icons/repobar.png"
+    },
+    {
+      "slug": "poo",
+      "name": "Poo",
+      "description": "Find and safely clear build folders, caches, simulators and old agent worktrees that fill a developer's disk.",
+      "category": "dev",
+      "repo": "morajabi/poo",
+      "website": "https://poo.morajabi.com",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 839,
+      "latestRelease": {
+        "tag": "v0.1.30",
+        "date": "2026-12-26"
+      },
+      "icon": "assets/icons/poo.png"
+    },
+    {
+      "slug": "diffcode",
+      "name": "DiffCode",
+      "description": "Review Git changes side by side and commit them line by line in a lightweight native app.",
+      "category": "dev",
+      "repo": "ihou/DiffCode",
+      "website": "https://ihou.github.io/DiffCode/",
+      "license": "GPL-3.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": "diffcode",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 522,
+      "latestRelease": {
+        "tag": "v0.79.0",
+        "date": "2026-12-31"
+      },
+      "icon": "assets/icons/diffcode.png"
+    },
+    {
+      "slug": "device-hub-pro",
+      "name": "Device Hub Pro",
+      "description": "Run Android emulators, Android phones and iOS simulators side by side in one window.",
+      "category": "dev",
+      "repo": "gitemre/device-hub-pro",
+      "website": "https://gitemre.github.io/device-hub-pro",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 235,
+      "latestRelease": {
+        "tag": "v1.3.2",
+        "date": "2026-12-23"
+      },
+      "icon": "assets/icons/device-hub-pro.png"
+    },
+    {
+      "slug": "app-anatomy",
+      "name": "App Anatomy",
+      "description": "Inspect any installed Mac app: its bundle, signature, permissions and related files.",
+      "category": "dev",
+      "repo": "laszlo-farkas/app-anatomy",
+      "website": "https://laszlo-farkas.com/apps/app-anatomy/",
+      "license": "BSD-3-Clause",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 41,
+      "latestRelease": {
+        "tag": "v0.1.4",
+        "date": "2026-12-23"
+      },
+      "icon": "assets/icons/app-anatomy.png"
+    },
+    {
+      "slug": "maccy",
+      "name": "Maccy",
+      "description": "Search your clipboard history with a keystroke, in a lightweight app that stays out of the way.",
+      "category": "launch",
+      "repo": "p0deje/Maccy",
+      "website": "https://maccy.app",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": "maccy",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Paste"
+      ],
+      "stars": 22844,
+      "latestRelease": {
+        "tag": "2.8.0",
+        "date": "2026-10-26"
+      },
+      "icon": "assets/icons/maccy.png"
+    },
+    {
+      "slug": "tinycast",
+      "name": "Tinycast",
+      "description": "Launch apps, search clipboard history, calculate, expand snippets and tile windows from one small launcher.",
+      "category": "launch",
+      "repo": "abue-ammar/tinycast",
+      "website": "https://tinycast.dev",
+      "license": "AGPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": "tinycast",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Raycast",
+        "Alfred"
+      ],
+      "stars": 11270,
+      "latestRelease": {
+        "tag": "v0.23.0",
+        "date": "2026-12-23"
+      },
+      "icon": "assets/icons/tinycast.svg"
+    },
+    {
+      "slug": "vicinae",
+      "name": "Vicinae",
+      "description": "Launch apps, search clipboard history and run Raycast extensions from a command palette written in C++.",
+      "category": "launch",
+      "repo": "vicinaehq/vicinae",
+      "website": "https://vicinae.com",
+      "license": "GPL-3.0",
+      "builtWith": "Qt",
+      "minMacOS": "14.4",
+      "homebrew": "vicinae",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Raycast",
+        "Alfred"
+      ],
+      "stars": 11094,
+      "latestRelease": {
+        "tag": "v0.31.3",
+        "date": "2026-12-28"
+      },
+      "icon": "assets/icons/vicinae.png"
+    },
+    {
+      "slug": "whisk",
+      "name": "Whisk",
+      "description": "Browse a visual clipboard history with pins, search operators, a paste stack and rich previews.",
+      "category": "launch",
+      "repo": "nathan-poncet/whisk",
+      "website": "https://nathan-poncet.github.io/whisk/",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [
+        "Paste"
+      ],
+      "stars": 39,
+      "latestRelease": {
+        "tag": "v1.0.7",
+        "date": "2026-11-19"
+      },
+      "icon": "assets/icons/whisk.png"
+    },
+    {
+      "slug": "thaw",
+      "name": "Thaw",
+      "description": "Hide, arrange and search menu bar items, with a floating bar for the ones you tuck away.",
+      "category": "menubar",
+      "repo": "thaw-app/Thaw",
+      "website": null,
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": "thaw",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Bartender"
+      ],
+      "stars": 13498,
+      "latestRelease": {
+        "tag": "3.0.2",
+        "date": "2026-12-23"
+      },
+      "icon": "assets/icons/thaw.png"
+    },
+    {
+      "slug": "mactools",
+      "name": "MacTools",
+      "description": "Get a collection of small menu bar tools behind one searchable command palette.",
+      "category": "menubar",
+      "repo": "mactools-app/MacTools",
+      "website": "https://mactools.ggbond.app",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": "mactools",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 1475,
+      "latestRelease": {
+        "tag": "v2.2.5",
+        "date": "2026-12-07"
+      },
+      "icon": "assets/icons/mactools.png"
+    },
+    {
+      "slug": "docky",
+      "name": "Docky",
+      "description": "Replace the Dock with one you can lay out yourself, with live window previews, widgets and a Launchpad.",
+      "category": "menubar",
+      "repo": "josejuanqm/docky",
+      "website": "https://getdocky.com",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 1476,
+      "latestRelease": {
+        "tag": "v0.9.7",
+        "date": "2026-10-28"
+      },
+      "icon": "assets/icons/docky.png"
+    },
+    {
+      "slug": "batteryboi",
+      "name": "BatteryBoi",
+      "description": "See battery time left in hours and minutes, plus the charge of your Bluetooth accessories.",
+      "category": "menubar",
+      "repo": "thebarbican19/BatteryBoi",
+      "website": null,
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "11",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 871,
+      "latestRelease": {
+        "tag": "Version2.4.1#27",
+        "date": "2023-09-20"
+      },
+      "icon": "assets/icons/batteryboi.png"
+    },
+    {
+      "slug": "ledge-2",
+      "name": "Ledge",
+      "description": "Turn the notch into a panel for music, a focus timer, your next meeting, weather and notes.",
+      "category": "menubar",
+      "repo": "egemertbalcik/Ledge",
+      "website": "https://ledgeapp.dev",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 31,
+      "latestRelease": {
+        "tag": "v1.4.0",
+        "date": "2026-11-27"
+      },
+      "icon": "assets/icons/ledge-2.png"
+    },
+    {
+      "slug": "cybokron-dock-groups",
+      "name": "Cybokron Dock Groups",
+      "description": "Group apps and websites, then open, hide or quit each group from its own Dock icon.",
+      "category": "menubar",
+      "repo": "ercanatay/cybokron-dock-groups",
+      "website": "https://cybokron.com/dock-groups/",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 16,
+      "latestRelease": {
+        "tag": "v0.25.0",
+        "date": "2026-12-19"
+      },
+      "icon": "assets/icons/cybokron-dock-groups.png"
+    },
+    {
+      "slug": "visor",
+      "name": "Visor",
+      "description": "Use the notch for music, lyrics, calendar, tasks and a file shelf.",
+      "category": "menubar",
+      "repo": "apurvamukherjee/visor",
+      "website": "https://apurvamukherjee.github.io/visor/",
+      "license": "GPL-3.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 6,
+      "latestRelease": {
+        "tag": "v4.13.1",
+        "date": "2026-12-22"
+      },
+      "icon": "assets/icons/visor.png"
+    },
+    {
+      "slug": "charge-wave",
+      "name": "Charge Wave",
+      "description": "Play a water or physics animation beside the port when you plug in MagSafe.",
+      "category": "menubar",
+      "repo": "daniel-trackpad-apps/charge-wave",
+      "website": "https://daniel-trackpad-apps.github.io/charge-wave/",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 2,
+      "latestRelease": {
+        "tag": "v0.3.0",
+        "date": "2026-12-13"
+      },
+      "icon": "assets/icons/charge-wave.png"
+    },
+    {
+      "slug": "monitorcontrol",
+      "name": "MonitorControl",
+      "description": "Control the brightness and volume of external monitors with your keyboard or menu bar.",
+      "category": "display",
+      "repo": "MonitorControl/MonitorControl",
+      "website": "https://monitorcontrol.app",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "10.14",
+      "homebrew": "monitorcontrol",
+      "pricing": "Free",
+      "alternativeTo": [
+        "BetterDisplay"
+      ],
+      "stars": 35135,
+      "latestRelease": {
+        "tag": "v4.4.0",
+        "date": "2026-09-15"
+      },
+      "icon": "assets/icons/monitorcontrol.png"
+    },
+    {
+      "slug": "remote-buddy",
+      "name": "Remote Buddy",
+      "description": "Turn a Bluetooth remote into a voice input button and per-app shortcut controller.",
+      "category": "display",
+      "repo": "zfdang/remote-buddy",
+      "website": "https://remote.zfdang.com/index.en.html",
+      "license": "GPL-3.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 496,
+      "latestRelease": {
+        "tag": "v26-12-31.1283",
+        "date": "2026-12-31"
+      },
+      "icon": "assets/icons/remote-buddy.png"
+    },
+    {
+      "slug": "keyflag",
+      "name": "KeyFlag",
+      "description": "See your current keyboard layout as a flag in the menu bar and by the cursor, remembered for each app.",
+      "category": "display",
+      "repo": "kurtcz/KeyFlag",
+      "website": null,
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 5,
+      "latestRelease": {
+        "tag": "v0.2.2",
+        "date": "2026-12-06"
+      },
+      "icon": "assets/icons/keyflag.png"
+    },
+    {
+      "slug": "gesture-window",
+      "name": "Gesture Window",
+      "description": "Snap, maximize or minimize windows with trackpad gestures you choose.",
+      "category": "display",
+      "repo": "laszlo-farkas/gesture-window",
+      "website": "https://laszlo-farkas.com/apps/gesture-window/",
+      "license": "BSD-3-Clause",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 4,
+      "latestRelease": {
+        "tag": "v0.1.26",
+        "date": "2026-12-30"
+      },
+      "icon": "assets/icons/gesture-window.png"
+    },
+    {
+      "slug": "ezswitch",
+      "name": "EzSwitch",
+      "description": "Switch keyboard layouts with a tap, and fix text typed in the wrong layout with a double Shift.",
+      "category": "display",
+      "repo": "alexrel/EzSwitch",
+      "website": "https://alexrel.com/ezswitch",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 0,
+      "latestRelease": {
+        "tag": "v1.2.1",
+        "date": "2026-11-20"
+      },
+      "icon": "assets/icons/ezswitch.png"
+    },
+    {
+      "slug": "purge",
+      "name": "Purge",
+      "description": "Find caches, developer junk and large files, see what is safe to clean, and move it to the Trash.",
+      "category": "files",
+      "repo": "jithin-sabu/purge-app",
+      "website": "https://purgemac.com",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "13",
+      "homebrew": "purge",
+      "pricing": "Free",
+      "alternativeTo": [
+        "CleanMyMac"
+      ],
+      "stars": 2316,
+      "latestRelease": {
+        "tag": "v1.23.0",
+        "date": "2026-12-28"
+      },
+      "icon": "assets/icons/purge.png"
+    },
+    {
+      "slug": "caskhub",
+      "name": "CaskHub",
+      "description": "Browse, install and manage Homebrew casks without the command line.",
+      "category": "files",
+      "repo": "alielsokary/CaskHub",
+      "website": null,
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15.6",
+      "homebrew": "caskhub",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 1610,
+      "latestRelease": {
+        "tag": "0.11.0",
+        "date": "2026-12-27"
+      },
+      "icon": "assets/icons/caskhub.png"
+    },
+    {
+      "slug": "airsync",
+      "name": "AirSync",
+      "description": "Share clipboard, notifications and files between an Android phone and your Mac.",
+      "category": "files",
+      "repo": "sameerasw/airsync-mac",
+      "website": "https://sameerasw.com/airsync",
+      "license": "MPL-2.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14.5",
+      "homebrew": "airsync",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 939,
+      "latestRelease": {
+        "tag": "v4.3.0",
+        "date": "2026-12-22"
+      },
+      "icon": "assets/icons/airsync.png"
+    },
+    {
+      "slug": "strata-files",
+      "name": "Strata Files",
+      "description": "Manage files with plain-English search, real-time folder sizes and a visual disk usage map.",
+      "category": "files",
+      "repo": "cristipufu/strata-files",
+      "website": "https://stratafiles.app/",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": "strata-files",
+      "pricing": "Free",
+      "alternativeTo": [
+        "DaisyDisk",
+        "Path Finder"
+      ],
+      "stars": 923,
+      "latestRelease": {
+        "tag": "v0.9.2",
+        "date": "2026-12-25"
+      },
+      "icon": "assets/icons/strata-files.png"
+    },
+    {
+      "slug": "harbor",
+      "name": "Harbor",
+      "description": "Download direct links, magnet links and torrents from one queue.",
+      "category": "files",
+      "repo": "thsnkhn/harbor",
+      "website": "https://thsnkhn.github.io/harbor/",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15.6",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 863,
+      "latestRelease": {
+        "tag": "v1.11.1",
+        "date": "2026-12-31"
+      },
+      "icon": "assets/icons/harbor.png"
+    },
+    {
+      "slug": "zen-folders",
+      "name": "Zen Folders",
+      "description": "Explore files in a Windows-style layout with tabs, split view, an address bar and previews.",
+      "category": "files",
+      "repo": "SanketHiremath/zen_folders",
+      "website": null,
+      "license": "Apache-2.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 176,
+      "latestRelease": {
+        "tag": "v1.3.0",
+        "date": "2026-12-16"
+      },
+      "icon": "assets/icons/zen-folders.png"
+    },
+    {
+      "slug": "yummyorange",
+      "name": "YummyOrange",
+      "description": "Convert, edit or compress a file by dragging it onto a wheel that opens under your pointer.",
+      "category": "files",
+      "repo": "furqan4545/yummyorange",
+      "website": "https://yummyorange.com",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "13",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 65,
+      "latestRelease": {
+        "tag": "v1.0.21",
+        "date": "2026-12-16"
+      },
+      "icon": "assets/icons/yummyorange.png"
+    },
+    {
+      "slug": "filetor",
+      "name": "Filetor",
+      "description": "Move files between two panes in a native file manager.",
+      "category": "files",
+      "repo": "davidpraznik/Filetor",
+      "website": "https://davidpraznik.com/filetor/",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [
+        "Path Finder"
+      ],
+      "stars": 47,
+      "latestRelease": {
+        "tag": "v1.7.1",
+        "date": "2026-12-26"
+      },
+      "icon": "assets/icons/filetor.png"
+    },
+    {
+      "slug": "file-lock",
+      "name": "File Lock",
+      "description": "Encrypt any file or folder and unlock it with Touch ID.",
+      "category": "files",
+      "repo": "daniel-trackpad-apps/FileLock",
+      "website": "https://daniel-trackpad-apps.github.io/FileLock/",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 3,
+      "latestRelease": {
+        "tag": "v1.3",
+        "date": "2026-12-09"
+      },
+      "icon": "assets/icons/file-lock.png"
+    },
+    {
+      "slug": "netnewswire",
+      "name": "NetNewsWire",
+      "description": "Read RSS feeds in a fast native reader with no ads or tracking.",
+      "category": "prod",
+      "repo": "Ranchero-Software/NetNewsWire",
+      "website": "https://netnewswire.com",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": "netnewswire",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Reeder"
+      ],
+      "stars": 10656,
+      "latestRelease": {
+        "tag": "iOS-7.4.1-7256",
+        "date": "2026-12-20"
+      },
+      "icon": "assets/icons/netnewswire.png"
+    },
+    {
+      "slug": "itsycal",
+      "name": "Itsycal",
+      "description": "See your calendar and add events from a tiny menu bar app that works with macOS Calendar.",
+      "category": "prod",
+      "repo": "sfsam/Itsycal",
+      "website": "https://mowglii.com/itsycal/",
+      "license": "MIT",
+      "builtWith": "AppKit",
+      "minMacOS": null,
+      "homebrew": "itsycal",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Fantastical"
+      ],
+      "stars": 4081,
+      "latestRelease": null,
+      "icon": "assets/icons/itsycal.png"
+    },
+    {
+      "slug": "clocker",
+      "name": "Clocker",
+      "description": "Compare time zones and plan meetings across them from the menu bar.",
+      "category": "prod",
+      "repo": "n0shake/clocker",
+      "website": "https://abhishekbanthia.com/clocker",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": "clocker",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 634,
+      "latestRelease": {
+        "tag": "v26.13",
+        "date": "2026-05-16"
+      },
+      "icon": "assets/icons/clocker.png"
+    },
+    {
+      "slug": "voxcarrel",
+      "name": "VoxCarrel",
+      "description": "Keep audiobooks, ebooks and comics in one library, stored in ordinary folders you control.",
+      "category": "prod",
+      "repo": "gemglobalventures/voxcarrel",
+      "website": "https://voxcarrel.com",
+      "license": "AGPL-3.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free, paid Pro",
+      "alternativeTo": [],
+      "stars": 12,
+      "latestRelease": {
+        "tag": "v1.3.0",
+        "date": "2026-12-29"
+      },
+      "icon": "assets/icons/voxcarrel.png"
+    },
+    {
+      "slug": "spacedout",
+      "name": "SpacedOut",
+      "description": "Get full-screen reminders you can't miss, synced with Apple Reminders and Calendar.",
+      "category": "prod",
+      "repo": "gagankishoreint-glitch/SpacedOut",
+      "website": "https://gagankishoreint-glitch.github.io/SpacedOut/",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 6,
+      "latestRelease": {
+        "tag": "v1.0.3",
+        "date": "2026-12-13"
+      },
+      "icon": "assets/icons/spacedout.png"
+    },
+    {
+      "slug": "quikanva",
+      "name": "Quikanva",
+      "description": "Open a sketch canvas with one shortcut for quick diagrams and hand-drawn notes that autosave.",
+      "category": "prod",
+      "repo": "mikr13/quikanva",
+      "website": null,
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 4,
+      "latestRelease": {
+        "tag": "v0.4.2",
+        "date": "2026-12-07"
+      },
+      "icon": "assets/icons/quikanva.png"
+    },
+    {
+      "slug": "tolaria",
+      "name": "Tolaria",
+      "description": "Build a second brain from local Markdown files with Git history and AI agents.",
+      "category": "write",
+      "repo": "refactoringhq/tolaria",
+      "website": "https://tolaria.md/",
+      "license": "AGPL-3.0",
+      "builtWith": "Tauri",
+      "minMacOS": null,
+      "homebrew": "tolaria",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Bear"
+      ],
+      "stars": 20753,
+      "latestRelease": {
+        "tag": "v2026-12-24",
+        "date": "2026-12-24"
+      },
+      "icon": "assets/icons/tolaria.png"
+    },
+    {
+      "slug": "markedit",
+      "name": "MarkEdit",
+      "description": "Edit Markdown in a lightweight native app that is as simple as TextEdit.",
+      "category": "write",
+      "repo": "MarkEdit-app/MarkEdit",
+      "website": null,
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": "markedit",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Typora"
+      ],
+      "stars": 6168,
+      "latestRelease": {
+        "tag": "v1.38.0",
+        "date": "2026-12-10"
+      },
+      "icon": "assets/icons/markedit.png"
+    },
+    {
+      "slug": "md-preview",
+      "name": "Markdown Preview",
+      "description": "Open and read Markdown files instantly, without launching an editor.",
+      "category": "write",
+      "repo": "pluk-inc/markdown-preview",
+      "website": "https://markdownpreview.app",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": "markdown-preview",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 3237,
+      "latestRelease": {
+        "tag": "v0.0.80",
+        "date": "2026-12-30"
+      },
+      "icon": "assets/icons/md-preview.png"
+    },
+    {
+      "slug": "iina",
+      "name": "IINA",
+      "description": "Play almost any video in a modern native player built on mpv.",
+      "category": "media",
+      "repo": "iina/iina",
+      "website": "https://iina.io",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "11",
+      "homebrew": "iina",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Infuse"
+      ],
+      "stars": 47781,
+      "latestRelease": {
+        "tag": "v1.5.2",
+        "date": "2026-11-29"
+      },
+      "icon": "assets/icons/iina.png"
+    },
+    {
+      "slug": "cap",
+      "name": "Cap",
+      "description": "Record, edit and share your screen with a link, and self-host it if you want to own the data.",
+      "category": "media",
+      "repo": "CapSoftware/Cap",
+      "website": "https://cap.so",
+      "license": "AGPL-3.0",
+      "builtWith": "Rust",
+      "minMacOS": null,
+      "homebrew": "cap",
+      "pricing": "Free plan, paid cloud",
+      "alternativeTo": [
+        "Loom",
+        "Screen Studio"
+      ],
+      "stars": 27405,
+      "latestRelease": {
+        "tag": "cap-v0.7.1",
+        "date": "2026-12-13"
+      },
+      "icon": "assets/icons/cap.png"
+    },
+    {
+      "slug": "palmier-pro",
+      "name": "Palmier Pro",
+      "description": "Edit video on a timeline that Claude, Codex or Cursor can work on with you.",
+      "category": "media",
+      "repo": "palmier-io/palmier-pro",
+      "website": "https://palmier.io",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": "palmier-pro",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 14966,
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "date": "2026-12-22"
+      },
+      "icon": "assets/icons/palmier-pro.png"
+    },
+    {
+      "slug": "quickrecorder",
+      "name": "QuickRecorder",
+      "description": "Record a screen, window, app or region with system audio in a lightweight app.",
+      "category": "media",
+      "repo": "lihaoyun6/QuickRecorder",
+      "website": null,
+      "license": "AGPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "12.3",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [
+        "CleanShot X",
+        "Loom"
+      ],
+      "stars": 8890,
+      "latestRelease": {
+        "tag": "1.6.9",
+        "date": "2025-06-11"
+      },
+      "icon": "assets/icons/quickrecorder.png"
+    },
+    {
+      "slug": "gifski",
+      "name": "Gifski",
+      "description": "Turn videos into high-quality GIFs with smooth gradients and small file sizes.",
+      "category": "media",
+      "repo": "sindresorhus/Gifski",
+      "website": "https://sindresorhus.com/gifski",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 8641,
+      "latestRelease": {
+        "tag": "v3.0.6",
+        "date": "2026-09-11"
+      },
+      "icon": "assets/icons/gifski.png"
+    },
+    {
+      "slug": "screendrop",
+      "name": "Screendrop",
+      "description": "Take screenshots, record your screen and share clips from your own infrastructure.",
+      "category": "media",
+      "repo": "fayazara/Screendrop",
+      "website": null,
+      "license": "CC0-1.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": "screendrop",
+      "pricing": "Free",
+      "alternativeTo": [
+        "CleanShot X",
+        "Loom"
+      ],
+      "stars": 2675,
+      "latestRelease": {
+        "tag": "v0.50.0",
+        "date": "2026-12-30"
+      },
+      "icon": "assets/icons/screendrop.svg"
+    },
+    {
+      "slug": "pika",
+      "name": "Pika",
+      "description": "Pick any color on screen and copy it as Hex, RGB, HSB, HSL, LAB or OKLCH.",
+      "category": "media",
+      "repo": "superhighfives/pika",
+      "website": "https://superhighfives.com/pika",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": "pika",
+      "pricing": "Free",
+      "alternativeTo": [
+        "Sip"
+      ],
+      "stars": 2648,
+      "latestRelease": {
+        "tag": "2.1.1",
+        "date": "2026-11-30"
+      },
+      "icon": "assets/icons/pika.png"
+    },
+    {
+      "slug": "equinox",
+      "name": "Equinox",
+      "description": "Turn your photos into dynamic wallpapers that change with the time, the sun or dark mode.",
+      "category": "media",
+      "repo": "rlxone/Equinox",
+      "website": "https://equinoxmac.com",
+      "license": "MIT",
+      "builtWith": "AppKit",
+      "minMacOS": "12",
+      "homebrew": "equinox",
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 2207,
+      "latestRelease": {
+        "tag": "v7.0",
+        "date": "2026-09-25"
+      },
+      "icon": "assets/icons/equinox.png"
+    },
+    {
+      "slug": "imageflow",
+      "name": "ImageFlow",
+      "description": "Edit images non-destructively by connecting more than 200 nodes.",
+      "category": "media",
+      "repo": "dmbfm/imageflow",
+      "website": "https://www.imageflowapp.com",
+      "license": "AGPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "26",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 49,
+      "latestRelease": {
+        "tag": "1.1",
+        "date": "2026-10-15"
+      },
+      "icon": "assets/icons/imageflow.png"
+    },
+    {
+      "slug": "skitchcraft",
+      "name": "SkitchCraft",
+      "description": "Capture your screen, annotate it and share it, in the style of Skitch.",
+      "category": "media",
+      "repo": "ErwannRobin/SkitchCraft",
+      "website": "https://skitchcraft.com",
+      "license": "MIT",
+      "builtWith": "Tauri",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 3,
+      "latestRelease": {
+        "tag": "v0.2.2",
+        "date": "2026-12-27"
+      },
+      "icon": "assets/icons/skitchcraft.png"
+    },
+    {
+      "slug": "finetune",
+      "name": "FineTune",
+      "description": "Set volume per app, play to several outputs at once and adjust a 10-band EQ from the menu bar.",
+      "category": "audio",
+      "repo": "ronitsingh10/FineTune",
+      "website": null,
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15.4",
+      "homebrew": "finetune",
+      "pricing": "Free",
+      "alternativeTo": [
+        "SoundSource"
+      ],
+      "stars": 10648,
+      "latestRelease": {
+        "tag": "v1.9.0",
+        "date": "2026-07-09"
+      },
+      "icon": "assets/icons/finetune.png"
+    },
+    {
+      "slug": "lyrimuse",
+      "name": "Lyrimuse",
+      "description": "Show word-synced lyrics on the desktop, in the menu bar or by the notch.",
+      "category": "audio",
+      "repo": "Yudaotor/lyrimuse",
+      "website": "https://yudaotor.github.io/lyrimuse/",
+      "license": "GPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 655,
+      "latestRelease": {
+        "tag": "v1.16.0",
+        "date": "2026-12-25"
+      },
+      "icon": "assets/icons/lyrimuse.png"
+    },
+    {
+      "slug": "macamp",
+      "name": "MacAmp",
+      "description": "Relive Winamp 2.95 on the Mac with classic skins, a 10-band EQ, playlists and radio.",
+      "category": "audio",
+      "repo": "alexrel/macamp",
+      "website": "https://alexrel.com/macamp",
+      "license": "MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 339,
+      "latestRelease": {
+        "tag": "v0.23",
+        "date": "2026-12-29"
+      },
+      "icon": "assets/icons/macamp.png"
+    },
+    {
+      "slug": "icanhazmusic",
+      "name": "iCanHazMusic",
+      "description": "Play local or Subsonic music collections in an old-school player that handles many formats.",
+      "category": "audio",
+      "repo": "deseven/iCanHazMusic",
+      "website": "https://icanhazapps.d7.wtf/music",
+      "license": "AGPL-3.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15.4",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 40,
+      "latestRelease": {
+        "tag": "1.4.0",
+        "date": "2026-11-24"
+      },
+      "icon": "assets/icons/icanhazmusic.png"
+    },
+    {
+      "slug": "foxsay",
+      "name": "FoxSay",
+      "description": "Dictate into any app with on-device Parakeet or Whisper speech models.",
+      "category": "audio",
+      "repo": "skulkworks/foxsay",
+      "website": "https://skulkworks.dev/foxsay",
+      "license": "Apache-2.0",
+      "builtWith": "SwiftUI",
+      "minMacOS": "14",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [
+        "Wispr Flow"
+      ],
+      "stars": 22,
+      "latestRelease": {
+        "tag": "2.2.2",
+        "date": "2026-09-17"
+      },
+      "icon": "assets/icons/foxsay.png"
+    },
+    {
+      "slug": "glidify",
+      "name": "Glidify",
+      "description": "Listen to Spotify in a native client with translated lyrics and a 6-band EQ.",
+      "category": "audio",
+      "repo": "qupe/Glidify",
+      "website": "https://glidify.de",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 22,
+      "latestRelease": {
+        "tag": "v2.1.1",
+        "date": "2026-12-26"
+      },
+      "icon": "assets/icons/glidify.png"
+    },
+    {
+      "slug": "soundpane",
+      "name": "Soundpane",
+      "description": "Set the volume and audio output of each app from the menu bar.",
+      "category": "audio",
+      "repo": "laszlo-farkas/soundpane",
+      "website": "https://laszlo-farkas.com/apps/soundpane/",
+      "license": "BSD-3-Clause",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [
+        "SoundSource"
+      ],
+      "stars": 10,
+      "latestRelease": {
+        "tag": "v1.0.20",
+        "date": "2026-12-26"
+      },
+      "icon": "assets/icons/soundpane.png"
+    },
+    {
+      "slug": "oralo-ai-teleprompter",
+      "name": "Oralo",
+      "description": "Read from a teleprompter that follows your voice, processed on your device.",
+      "category": "audio",
+      "repo": "CH563/oralo",
+      "website": "https://oralo.fun",
+      "license": "MIT",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 7,
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "date": "2026-11-22"
+      },
+      "icon": "assets/icons/oralo-ai-teleprompter.png"
+    },
+    {
+      "slug": "pitchtap",
+      "name": "PitchTap",
+      "description": "Shift the pitch of any app's audio live without changing its tempo.",
+      "category": "audio",
+      "repo": "gkudva96/pitchtap",
+      "website": "https://gkudva96.github.io/pitchtap/",
+      "license": "GPL-3.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 5,
+      "latestRelease": {
+        "tag": "v0.4.2",
+        "date": "2026-10-24"
+      },
+      "icon": "assets/icons/pitchtap.png"
+    },
+    {
+      "slug": "clearly",
+      "name": "Clearly",
+      "description": "Write Markdown with live Mermaid diagrams, KaTeX math and tables on Mac, iPhone and iPad.",
+      "category": "source",
+      "repo": "Shpigford/clearly",
+      "website": "https://clearly.md",
+      "license": "FSL-1.1-MIT",
+      "builtWith": "SwiftUI",
+      "minMacOS": "15",
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 1229,
+      "latestRelease": {
+        "tag": "v3.3.0",
+        "date": "2026-08-23"
+      },
+      "icon": "assets/icons/clearly.png"
+    },
+    {
+      "slug": "contained",
+      "name": "Contained",
+      "description": "Manage Apple's container CLI from a native dashboard, without Docker Desktop.",
+      "category": "source",
+      "repo": "tdeverx/contained-app",
+      "website": null,
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Free",
+      "alternativeTo": [],
+      "stars": 873,
+      "latestRelease": null,
+      "icon": "assets/icons/contained.png"
+    },
+    {
+      "slug": "devot",
+      "name": "Devot",
+      "description": "Take local-first Markdown notes with live preview, encrypted sync and plugins.",
+      "category": "source",
+      "repo": "devot-notes/devot",
+      "website": "https://devot.online",
+      "license": "FSL-1.1-MIT",
+      "builtWith": "Tauri",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Paid builds",
+      "alternativeTo": [],
+      "stars": 92,
+      "latestRelease": {
+        "tag": "v1.1.24",
+        "date": "2026-12-30"
+      },
+      "icon": "assets/icons/devot.png"
+    },
+    {
+      "slug": "appidge",
+      "name": "Appidge",
+      "description": "Choose which apps use your proxy, connect directly or get blocked.",
+      "category": "source",
+      "repo": "zyonlab/appidge",
+      "website": "https://appidge.com/",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "builtWith": "Swift",
+      "minMacOS": null,
+      "homebrew": null,
+      "pricing": "Paid builds",
+      "alternativeTo": [],
+      "stars": 6,
+      "latestRelease": {
+        "tag": "v2.0.2",
+        "date": "2026-12-29"
+      },
+      "icon": "assets/icons/appidge.png"
+    }
+  ]
+}
