@@ -19,7 +19,7 @@
   {"id":"volume","group":"Audio","name":"Volume & Sound Control","emoji":"🎚️","intro":"Control the sound of each app."},
   {"id":"music","group":"Audio","name":"Music Players & Lyrics","emoji":"🎵","intro":"Play your music and follow the words."},
   {"id":"speech","group":"Audio","name":"Dictation & Teleprompters","emoji":"🎙️","intro":"Type with your voice or read while you speak."},
-  {"id":"editors","group":"Development","name":"Code Editors & Terminals","emoji":"👩‍💻","intro":"Write code and run commands."},
+  {"id":"editors","group":"Development","name":"Code Editors & Terminals","emoji":"📄","intro":"Write code and run commands."},
   {"id":"git","group":"Development","name":"Git & GitHub Tools","emoji":"🔀","intro":"Review changes and keep up with your repos."},
   {"id":"dev-tools","group":"Development","name":"Database, Port & Device Tools","emoji":"🛠️","intro":"Query data, free up ports and test on devices."},
   {"id":"ai-chat","group":"AI","name":"Local AI & Multi-Agent Apps","emoji":"✨","intro":"Run models on your Mac and work with several agents."},

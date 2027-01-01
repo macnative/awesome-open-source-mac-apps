@@ -15,18 +15,44 @@ A curated list of **75 open source Mac apps** you can install today, from menu b
 
 ## Contents
 
-| | Categories |
-| :-- | :-- |
-| **Everyday Tools** | 🚀 [Launchers](#launchers) <sub>2</sub><br>📋 [Clipboard Managers](#clipboard-managers) <sub>2</sub><br>📅 [Calendars, Time Zones & Reminders](#calendars-time-zones--reminders) <sub>3</sub><br>📝 [Markdown Editors & Notes](#markdown-editors--notes) <sub>3</sub><br>📚 [RSS Readers & Ebook Libraries](#rss-readers--ebook-libraries) <sub>2</sub> |
-| **Desktop & Input** | 🧭 [Menu Bar Apps](#menu-bar-apps) <sub>3</sub><br>💻 [Notch Apps](#notch-apps) <sub>2</sub><br>🎨 [Dock, Wallpaper & Customization](#dock-wallpaper--customization) <sub>4</sub><br>🖥️ [Window Management & Displays](#window-management--displays) <sub>2</sub><br>⌨️ [Keyboard & Input Tools](#keyboard--input-tools) <sub>3</sub> |
-| **Files & System** | 🗂️ [File Managers](#file-managers) <sub>3</sub><br>📦 [File Sharing, Conversion & Encryption](#file-sharing-conversion--encryption) <sub>4</sub><br>🧹 [Disk Cleaners](#disk-cleaners) <sub>2</sub><br>🔍 [App Installers & Inspectors](#app-installers--inspectors) <sub>2</sub> |
-| **Photo & Video** | 📸 [Screenshots & Screen Recording](#screenshots--screen-recording) <sub>4</sub><br>🎬 [Video Players & Editors](#video-players--editors) <sub>3</sub><br>🖌️ [Design & Image Editing](#design--image-editing) <sub>3</sub> |
-| **Audio** | 🎚️ [Volume & Sound Control](#volume--sound-control) <sub>3</sub><br>🎵 [Music Players & Lyrics](#music-players--lyrics) <sub>4</sub><br>🎙️ [Dictation & Teleprompters](#dictation--teleprompters) <sub>2</sub> |
-| **Development** | 👩‍💻 [Code Editors & Terminals](#code-editors--terminals) <sub>3</sub><br>🔀 [Git & GitHub Tools](#git--github-tools) <sub>2</sub><br>🛠️ [Database, Port & Device Tools](#database-port--device-tools) <sub>3</sub> |
-| **AI** | ✨ [Local AI & Multi-Agent Apps](#local-ai--multi-agent-apps) <sub>3</sub><br>🔌 [AI Agent Tools](#ai-agent-tools) <sub>3</sub><br>🤖 [Coding Agent Monitors & Terminals](#coding-agent-monitors--terminals) <sub>5</sub> |
-| **Other** | 🔎 [Source-Available Apps](#source-available-apps) <sub>4</sub> |
-
-More: [Free alternatives](#free-alternatives-to-paid-mac-apps) · [Most starred](#most-starred) · [FAQ](#faq) · [Contributing](#contributing)
+- 💸 [Free Alternatives to Paid Mac Apps](#free-alternatives-to-paid-mac-apps)
+- ⭐ [Most Starred](#most-starred)
+- ☀️ **Everyday Tools**
+  - 🚀 [Launchers](#launchers) (2)
+  - 📋 [Clipboard Managers](#clipboard-managers) (2)
+  - 📅 [Calendars, Time Zones & Reminders](#calendars-time-zones--reminders) (3)
+  - 📝 [Markdown Editors & Notes](#markdown-editors--notes) (3)
+  - 📚 [RSS Readers & Ebook Libraries](#rss-readers--ebook-libraries) (2)
+- 🖱️ **Desktop & Input**
+  - 🧭 [Menu Bar Apps](#menu-bar-apps) (3)
+  - 💻 [Notch Apps](#notch-apps) (2)
+  - 🎨 [Dock, Wallpaper & Customization](#dock-wallpaper--customization) (4)
+  - 🖥️ [Window Management & Displays](#window-management--displays) (2)
+  - ⌨️ [Keyboard & Input Tools](#keyboard--input-tools) (3)
+- 💾 **Files & System**
+  - 🗂️ [File Managers](#file-managers) (3)
+  - 📦 [File Sharing, Conversion & Encryption](#file-sharing-conversion--encryption) (4)
+  - 🧹 [Disk Cleaners](#disk-cleaners) (2)
+  - 🔍 [App Installers & Inspectors](#app-installers--inspectors) (2)
+- 📷 **Photo & Video**
+  - 📸 [Screenshots & Screen Recording](#screenshots--screen-recording) (4)
+  - 🎬 [Video Players & Editors](#video-players--editors) (3)
+  - 🖌️ [Design & Image Editing](#design--image-editing) (3)
+- 🎧 **Audio**
+  - 🎚️ [Volume & Sound Control](#volume--sound-control) (3)
+  - 🎵 [Music Players & Lyrics](#music-players--lyrics) (4)
+  - 🎙️ [Dictation & Teleprompters](#dictation--teleprompters) (2)
+- 🧑‍💻 **Development**
+  - 📄 [Code Editors & Terminals](#code-editors--terminals) (3)
+  - 🔀 [Git & GitHub Tools](#git--github-tools) (2)
+  - 🛠️ [Database, Port & Device Tools](#database-port--device-tools) (3)
+- 🧠 **AI**
+  - ✨ [Local AI & Multi-Agent Apps](#local-ai--multi-agent-apps) (3)
+  - 🔌 [AI Agent Tools](#ai-agent-tools) (3)
+  - 🤖 [Coding Agent Monitors & Terminals](#coding-agent-monitors--terminals) (5)
+- 🔎 [Source-Available Apps](#source-available-apps) (4)
+- ❓ [FAQ](#faq)
+- 🤝 [Contributing](#contributing)
 
 ## Free Alternatives to Paid Mac Apps
 

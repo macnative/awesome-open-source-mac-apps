@@ -97,11 +97,17 @@ const alternativeRows = [...alternatives].sort(([a], [b]) => a.localeCompare(b))
   return `| ${paid} | ${options.map((a) => `**${link(a)}**`).join(", ")} | ${compare} |`;
 });
 
-// Contents: one row per group, each category linked with its app count.
+// Contents: a nested list, one item per group with its categories below it.
+const GROUP_ICONS = {
+  "Everyday Tools": "☀️", "Desktop & Input": "🖱️", "Files & System": "💾", "Photo & Video": "📷",
+  Audio: "🎧", Development: "🧑‍💻", AI: "🧠",
+};
 const contents = [...new Set(categories.map((c) => c.group))].map((group) => {
   const links = categories.filter((c) => c.group === group)
-    .map((c) => `${c.emoji} [${c.name}](${anchor(c)}) <sub>${inCategory(c).length}</sub>`);
-  return `| **${group}** | ${links.join("<br>")} |`;
+    .map((c) => `${c.emoji} [${c.name}](${anchor(c)}) (${inCategory(c).length})`);
+  // A group without an icon is listed flat, without a parent item.
+  if (!GROUP_ICONS[group]) return links.map((l) => `- ${l}`).join("\n");
+  return `- ${GROUP_ICONS[group]} **${group}**\n${links.map((l) => `  - ${l}`).join("\n")}`;
 });
 
 const top = [...open].sort(byStars).slice(0, 10);
@@ -125,11 +131,11 @@ A curated list of **${open.length} open source Mac apps** you can install today,
 
 ## Contents
 
-| | Categories |
-| :-- | :-- |
+- 💸 [Free Alternatives to Paid Mac Apps](#free-alternatives-to-paid-mac-apps)
+- ⭐ [Most Starred](#most-starred)
 ${contents.join("\n")}
-
-More: [Free alternatives](#free-alternatives-to-paid-mac-apps) · [Most starred](#most-starred) · [FAQ](#faq) · [Contributing](#contributing)
+- ❓ [FAQ](#faq)
+- 🤝 [Contributing](#contributing)
 
 ## Free Alternatives to Paid Mac Apps
 
